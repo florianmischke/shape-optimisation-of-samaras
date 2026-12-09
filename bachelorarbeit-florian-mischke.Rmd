@@ -590,7 +590,7 @@ df_bezier_points |> ggplot(
   theme_minimal()
 ```
 
-The Bézier curves of multiple samaras were normalized and an average curve created by calculating the arithmetic means of curve points.
+The Bézier curves of multiple samaras were normalized using the following method: First, a common starting point for all curves was calculated by getting the means of the first curve points. Then, the same was done with the last curve points, all curve points inbetween were transformed by the factor needed for all curves to have the same length and direction, which are different for every curve. Lastly, an average curve was created by calculating the arithmetic means of curve points.
 
 Amplitudes of Bézier curves were calculated by using the first derivative: `slope = c(NA, diff(Y) / diff(X))` and `slope_change = c(NA, diff(sign(slope)))`.
 
