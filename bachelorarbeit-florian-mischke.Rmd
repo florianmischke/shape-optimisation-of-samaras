@@ -165,62 +165,20 @@ knitr::include_graphics("img/introduction/biomimetics_bottom_up_vs_top_down_hori
 knitr::include_graphics("img/introduction/biomimetics_bottom_up_vs_top_down.png")
 ```
 
-```{=latex}
-\noindent
-\begin{minipage}[t]{0.33\textwidth}
-\vspace{-\baselineskip}
-```
-
-```{r Ezra_et_al__tipuana_tipu, echo=FALSE, out.width="100%", fig.align="left", fig.cap="\\textbf{Parts of a samara}, using \\textit{Tipuana tipu} as an example: \\textbf{seed} at the bottom, sometimes referred to as \\textit{root}; \\textbf{rib} on the left side, referred to from here on as \\textit{leading edge}; \\textbf{wing} on the right side."}
-knitr::include_graphics("img/introduction/Ezra_et_al__tipuana_tipu.png")
-```
-
-```{=latex}
-\vspace{-\baselineskip}
-```
-
-\small Source: [@ezra_load-bearing_2023]\
-
 When looking at samaras flying or rather falling while autorotating thus slowing down the fall, one can easily come to the conclusion humankind can learn from these objects. Potential use cases are substitutes for parachutes, differently designed rotor blades for \acs{eg} helicopters, or a way to safely land sensor packages on the surface of the planet Mars. The latter is the reason for this bachelor thesis.\
 
-Figure \ref{fig:Ezra_et_al__tipuana_tipu} shows what samaras consist of, using *Tipuana tipu* (not a species of maple) as an example.\
-
-```{=latex}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.65\textwidth}
-\vspace{0pt}
-```
-
+Figure \ref{fig:samara_collage} (A) shows what samaras consist of, using *Tipuana tipu* (not a species of maple) as an example.\
 Substantial work has already been carried out in this area. Liu et al [-@liu_maple-seed-inspired_2026] designed an abstracted rectangular artificial samara, which they call *\ac{msi} rotochute*, claiming it had better efficacy than a natural maple seed (Figure \ref{fig:Liu_et_al__msi_rotochute}). The maple samara's leading edge was replaced by a counterweight, the seed (or *root* as seen in Figure \ref{fig:Liu_et_al__msi_rotochute}) by the *payload*.
-Nave et al [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:Nave_et_al__samaras}).
+Nave et al [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:samara_collage} (B)).
 
-```{r Nave_et_al__samaras, echo=FALSE, out.width="100%", fig.align="left", fig.cap="\\textbf{3D-printed samaras and their natural counterparts Norway maple (left) and Silver maple (right).}"}
-knitr::include_graphics("img/introduction/Nave_et_al__samaras.png")
+```{r samara_collage, echo=FALSE, out.width="100%", fig.align="left", fig.cap="\\textbf{Samaras and their potential use in biomimetics.} (A) Parts of a samara, using \\textit{Tipuana tipu} as an example: \\textbf{seed} at the bottom, sometimes referred to as \\textit{root}; \\textbf{rib} on the left side, referred to from here on as \\textit{leading edge}; \\textbf{wing} on the right side. (B) 3D-printed samaras and their natural counterparts Norway maple (left) and Silver maple (right). (C) Leading-edge vortex over the upper side and near the base of an autorotating samara."}
+knitr::include_graphics("img/introduction/samara_collage.png")
 ```
-
-```{=latex}
-\vspace{-\baselineskip}
-```
-
-\small Source: [@nave_wind_2021]
+\vspace{-2em} \small Sources: (A) [@ezra_load-bearing_2023]; (B) [@nave_wind_2021]; (C) [@lentink_leading-edge_2009]
 
 ### Leading-edge vortex (LEV)
 
-Samara-bearing trees and shrubs depend on wind to successfully disperse their seeds (*anemochory*). Samaras generate an unusually high lift that can be explained by the autorotation resulting in a \ac{lev} [@lentink_leading-edge_2009] and thus a reduced rate of descent, giving the samara more air time to be affected by the wind and reaching higher dispersal distances. The \acs{lev} is most prominent near the base of the samara, where the seed is located, at around 25% span, and merges with another vortex formed by the tip of the wing [@lentink_leading-edge_2009].
-
-```{r Lentink_et_al__lev, echo=FALSE, out.width="75%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Leading-edge vortex over the upper side and near the base of an autorotating samara.}"}
-knitr::include_graphics("img/introduction/Lentink_et_al__lev.png")
-```
-
-```{=latex}
-\vspace{-\baselineskip}
-```
-\small Source: [@lentink_leading-edge_2009]
-
-```{=latex}
-\end{minipage}
-```
+Samara-bearing trees and shrubs depend on wind to successfully disperse their seeds (*anemochory*). Samaras generate an unusually high lift that can be explained by the autorotation resulting in a \ac{lev} [@lentink_leading-edge_2009{}, Figure \ref{fig:samara_collage} (C)] and thus a reduced rate of descent, giving the samara more air time to be affected by the wind and reaching higher dispersal distances. The \acs{lev} is most prominent near the base of the samara, where the seed is located, at around 25% span, and merges with another vortex formed by the tip of the wing [@lentink_leading-edge_2009].
 
 ```{r Liu_et_al__msi_rotochute, echo=FALSE, out.width="75%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Design process of an artificial samara-like flyer.} (Original caption: 'Fabrication of the MSI rotochute.') (a) CT-Image of a maple samara; (b) mass distribution \"root\" (seed), \"counterweight\" (leading edge), and wing of a samara; (c) two level of abstraction of a maple samara; and (d) images of a constructed MSI rotochute."}
 knitr::include_graphics("img/introduction/Liu_et_al__msi_rotochute.png")
