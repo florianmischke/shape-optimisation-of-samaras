@@ -371,7 +371,7 @@ Table \ref{tab:planetary_parameters} compares planetary (and other celestial bod
 
 ## Aim, terminology and research questions
 
-**Aim.** This thesis aims to describe the outline of maple samara wings in a parameterised form that can serve as a starting point for designing technical samaras (see [Motivation](#motivation-space-exploration-landing-technologies-on-mars-and-other-bodies)).
+**Aim.** This thesis aims to describe the outline of maple samara wings in a parameterised form that can serve as a starting point for designing technical samaras (see [Motivation](#motivation-space-exploration-landing-technologies-on-mars-and-other-bodies)). This is categorized as a Top-down approach of biomimetics (Figure \ref{fig:biomimetics_bottom_up_vs_top_down}).
 
 **Terminology.** In this thesis, **topology** refers mainly to the two-dimensional outline of the wing, formed by the leading edge, trailing edge and wing tip. **Optimisation** refers to the long-term aim of deriving improved technical samara designs. Natural outlines are not assumed to be functional optima; their potential advantage for autorotation remains a hypothesis for future work (see [Outlook](#outlook)).
 
