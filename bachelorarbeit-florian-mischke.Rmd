@@ -2087,6 +2087,24 @@ plot_bezier_df_mean_curves +
   
 ```
 
+```{r complete_samara, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Suggestion for a complete artificial samara wing.} Average mean curves (red) and fitted tensile triangle curve (blue). Scales have been omitted because this suggestion was created manually."}
+t <- seq(0, 1, length=100)
+p_tip <- matrix(c(3.43,3.08, 5.22,-0.27, 5.49,-3.2, 1.62,-6.4), nrow=4, ncol=2, byrow=TRUE)
+
+p_tip <- p_tip*6.72
+
+bezier_points_tip <- bezier(t=t, p=p_tip)
+colnames(bezier_points_tip) <- c("X","Y")
+
+plot_bezier_df_mean_curves_raw +
+  geom_path(data = bezier_points_tip,
+            aes(x = X+2770, y = Y-1669), color = "blue", linewidth = 1) +
+  
+  theme(line = element_blank(),
+        text = element_blank(),
+        title = element_blank())
+```
+
 # Discussion
 
 ## Samples
@@ -2142,24 +2160,6 @@ The specific samara's flight behaviour was not taken into account in this thesis
 The \acs{le} and \acs{te} were normalised independently, which is another source of potential error. In the next version, and for higher accuracy, normalisation should be done in one step. 
 
 Also, with a sample size of six for each species, the shape of the artificial samara has room for improvement (see [Conclusion](#conclusion)).
-
-```{r complete_samara, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Suggestion for a complete artificial samara wing.} Average mean curves (red) and fitted tensile triangle curve (blue). Scales have been omitted because this suggestion was created manually."}
-t <- seq(0, 1, length=100)
-p_tip <- matrix(c(3.43,3.08, 5.22,-0.27, 5.49,-3.2, 1.62,-6.4), nrow=4, ncol=2, byrow=TRUE)
-
-p_tip <- p_tip*6.72
-
-bezier_points_tip <- bezier(t=t, p=p_tip)
-colnames(bezier_points_tip) <- c("X","Y")
-
-plot_bezier_df_mean_curves_raw +
-  geom_path(data = bezier_points_tip,
-            aes(x = X+2770, y = Y-1669), color = "blue", linewidth = 1) +
-  
-  theme(line = element_blank(),
-        text = element_blank(),
-        title = element_blank())
-```
 
 ## Complete samara wing
 
