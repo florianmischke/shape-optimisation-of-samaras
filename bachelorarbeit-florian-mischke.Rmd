@@ -2193,13 +2193,14 @@ This work sets a start for analysis of samara wing outlines by utilizing Bézier
 Only the wings were analysed in this thesis. In order to be able to construct a complete biomimetic samara, more parameters are necessary: weight distribution between the seed, \acs{le} and wing; center of gravity; shape of the seed or payload, respectively. 
 
 **Research questions:**
-(1) How do length, width and length-to-width ratio differ among the sampled trees? - 
+
+(1) How do length, width and length-to-width ratio differ among the sampled trees? \
 Length, width and length-to-width ratio differed significantly among the sampled trees. How much species effects and tree effects each contributed to these differences remains to be determined.
 
-(2) Can the wing outline be described by cubic Bézier curves? - 
-The wing outlines of 18 samaras could be described by cubic Bézier curves.
+(2) Can the wing outline be described by cubic Bézier curves? \
+The leading and trailing edges of 18 samaras could be described by cubic Bézier curves.
 
-(3) Can Mattheck's tensile triangles describe wing tips and veins? - 
+(3) Can Mattheck's tensile triangles describe wing tips and veins? \
 In multiple attempts, the wing tips and veins of maple samaras could not be reliably described using tensile triangles.
 
 
