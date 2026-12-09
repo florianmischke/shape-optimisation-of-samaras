@@ -472,7 +472,7 @@ A FIJI macro was written and used to automatically measure the samara's dimensio
 knitr::include_graphics("img/fiji/P1116384_processed.jpg")
 ```
 
-The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Build 242) by Posit Software. Mean, standard deviation, standard error and variance were calculated for all samples and for each species/sample separately. Length-to-width ratios were calculated, and the following tests were applied to them: **Kolmogorov–Smirnov** (attempted, but discarded because of ties, see [Discussion](#length-to-width-ratios)) and **Shapiro–Wilk** for normality, **Levene** for homogeneity of variances, **ANOVA** and **Kruskal–Wallis** for overall group differences, and **Mann–Whitney *U*** for differences between two selected groups.
+The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Build 242) by Posit Software. Mean, standard deviation, standard error and variance were calculated for all samples and for each species/sample separately. Length-to-width ratios were calculated, and the following tests were applied to them: **Kolmogorov–Smirnov** (attempted, but discarded because of ties, see [Discussion](#length-to-width-ratios)) and **Shapiro–Wilk** for normality; **Levene** for homogeneity of variances, **ANOVA**, **Kruskal–Wallis**, and **Dunn's post hoc test** for overall group differences; and **Mann–Whitney *U*** for differences between two selected groups.
 
 ## Geometry experiments in GeoGebra and Affinity
 
@@ -2161,7 +2161,7 @@ Again, normally distributed populations would have been preferred and more data 
 
 The Levene test showed no homogeneity of variance, so Kruskal–Wallis test was used to compare the groups, an ANOVA to examine if it gives the same result, even though it's a parametric test.
 
-The Kruskal–Wallis test and the ANOVA show, that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). According to the Mann–Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, table \ref{tab:wilcox}).
+The Kruskal–Wallis test and the ANOVA show, that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). The Dunn's post hoc test (Table \ref{tab:dunn}) showed significant differences in all groups (*\acs{A} campestre* Botanischer Garten - *\acs{A} platanoides* Spannskamp: adjusted p = `r round(dunn$res$P.adj[2],4)`; other groups: adjusted p < 0.0001), with the exception of the comparison between the two samples of *\acs{A} platanoides* (\acs{ipm} and Spannskamp, adjusted p = `r round(dunn$res$P.adj[3],4)`). According to the Mann–Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, table \ref{tab:wilcox}). This contradiction could not be fully resolved, but it may stem from the different ways the tests use the data: the Mann–Whitney *U* test compares only two groups, whereas Dunn's test evaluates those two groups in the context of all groups.
 
 Arithmetic means were calculated for comparison. However, because three of the four samples did not follow a normal distribution, the results should be interpreted with caution.
 
