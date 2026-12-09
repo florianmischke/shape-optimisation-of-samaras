@@ -472,7 +472,7 @@ A FIJI macro was written and used to automatically measure the samara's dimensio
 knitr::include_graphics("img/fiji/P1116384_processed.jpg")
 ```
 
-The results were processed in R code in a `.Rmd` file in RStudio by Posit Software. Mean, standard deviation, standard error and variance were calculated for all samples and for each species/sample separately. Length/width ratios were calculated and tests (Kolmogorov-Smirnov, Shapiro-Wilk, Levene, ANOVA, Kruskal-Wallis, Mann–Whitney *U* test) performed.
+The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Build 242) by Posit Software. Mean, standard deviation, standard error and variance were calculated for all samples and for each species/sample separately. Length-to-width ratios were calculated, and the following tests were applied to them: **Kolmogorov–Smirnov** (attempted, but discarded because of ties, see [Discussion](#length-to-width-ratios)) and **Shapiro–Wilk** for normality, **Levene** for homogeneity of variances, **ANOVA** and **Kruskal–Wallis** for overall group differences, and **Mann–Whitney *U*** for differences between two selected groups.
 
 ## Geometry experiments in GeoGebra and Affinity
 
