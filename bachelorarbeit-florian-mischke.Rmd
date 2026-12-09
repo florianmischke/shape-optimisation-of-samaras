@@ -2161,6 +2161,8 @@ The \acs{le} and \acs{te} were normalised independently, which is another source
 
 Also, with a sample size of six for each species, the shape of the artificial samara has room for improvement (see [Conclusion](#conclusion)).
 
+Formal statistical testing of these results was not possible within the time available and is recommended for future work.
+
 ## Complete samara wing
 
 Based on the available measurements, the first trailing-edge amplitude appears to lie `r label_upper` behind the leading edge, the second `r label_lower` behind it, while the two amplitudes appear to span `r label_horizontal` horizontally (see Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}).
