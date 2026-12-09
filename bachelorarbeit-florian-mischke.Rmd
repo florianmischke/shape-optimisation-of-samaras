@@ -853,7 +853,7 @@ kable(tbl_mean_ratios,
 
 ```
 
-### Shapiro-Wilk test
+### Shapiro–Wilk test
 
 ```{r}
 shapiro_Acampestre <- shapiro.test(my_data$ratio[my_data$Species == "Acer campestre"])
@@ -885,13 +885,13 @@ shapiro_table <- data.frame(
 )
 ```
 
-The Shapiro-Wilk tests (Table \ref{tab:shapiro}) show that of the four samples only *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`). For *\acs{A} campestre* (p `r pretty_p[1]`), *\acs{A} platanoides* (\ac{ipm}, p `r pretty_p[2]`), and *\acs{A} pseudoplatanus* (p `r pretty_p[4]`) no normal distribution can be assumed.
+The Shapiro–Wilk tests (Table \ref{tab:shapiro}) show that of the four samples only *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`). For *\acs{A} campestre* (p `r pretty_p[1]`), *\acs{A} platanoides* (\ac{ipm}, p `r pretty_p[2]`), and *\acs{A} pseudoplatanus* (p `r pretty_p[4]`) no normal distribution can be assumed.
 
 ```{r}
 kable(shapiro_table,
   format = "latex",
   booktabs = TRUE,
-  caption = "Results of Shapiro-Wilk tests",
+  caption = "Results of Shapiro–Wilk tests",
   label = "shapiro") |> kable_styling(latex_options = "HOLD_position")
 ```
 
@@ -943,7 +943,7 @@ kable(anova_tab,
   label = "anova") |> kable_styling(latex_options = "HOLD_position")
 ```
 
-### Kruskal-Wallis test
+### Kruskal–Wallis test
 
 ```{r echo=FALSE}
 kruskal <- kruskal.test(ratio ~ sample, data = my_data)
@@ -958,7 +958,7 @@ kruskal_table <- data.frame(
 p_kruskal <- kruskal_table$P_value
 ```
 
-The Kruskal-Wallis test (Ratio \~ sample, table \ref{tab:kruskal}) shows, there is a difference between at least two groups (p `r p_kruskal`).
+The Kruskal–Wallis test (Ratio \~ sample, table \ref{tab:kruskal}) shows, there is a difference between at least two groups (p `r p_kruskal`).
 
 ```{r}
 colnames(kruskal_table)[3] <- "Degrees of Freedom"
@@ -967,11 +967,11 @@ kable(kruskal_table,
   format = "latex",
   booktabs = TRUE,
   digits = 3,
-  caption = "Kruskal-Wallis test",
+  caption = "Kruskal–Wallis test",
   label = "kruskal") |> kable_styling(latex_options = "HOLD_position")
 ```
 
-### Mann-Whitney *U* test
+### Mann–Whitney *U* test
 
 ```{r echo=FALSE}
 my_data_platanoides <- my_data |> filter(Species == "Acer platanoides")
@@ -988,7 +988,7 @@ wilcox_table <- data.frame(
 p_wilcox <- wilcox_table$P_value
 ```
 
-The Mann-Whitney *U* test, comparing length-to-width ratios of samples of *\acs{A} platanoides* from the locations \ac{ipm} and Spannskamp, shows there is a difference between the two samples (p = `r p_wilcox`).
+The Mann–Whitney *U* test, comparing length-to-width ratios of samples of *\acs{A} platanoides* from the locations \ac{ipm} and Spannskamp, shows there is a difference between the two samples (p = `r p_wilcox`).
 
 ```{r}
 colnames(wilcox_table)[3] <- "P value"
@@ -996,7 +996,7 @@ kable(wilcox_table,
   format = "latex",
   booktabs = TRUE,
   digits = 3,
-  caption = "Mann-Whitney \\textit{U} test",
+  caption = "Mann–Whitney \\textit{U} test",
   label = "wilcox") |> kable_styling(latex_options = "HOLD_position")
 ```
 
@@ -2137,13 +2137,13 @@ Two photos of *\acs{A} campestre* could not be measured by the macro, therefore 
 
 Due to their distinctive shape, samaras of *\acs{A} pseudoplatanus* are expected to have the greatest length-to-width ratios. The measurements and calculations (Figure \ref{fig:ratios_boxplot} and Table \ref{tab:mean_ratios}) are consistent with this expectation. The mean ratio of *\acs{A} pseudoplatanus* is `r round(mean_ratios |> filter(Species == "Acer pseudoplatanus") |> select(mean_ratio),2)`, that of *\acs{A} campestre* is lowest with `r round(mean_ratios |> filter(Species == "Acer campestre") |> select(mean_ratio),2)`, *\acs{A} platanoides* samaras' ratios fall inbetween that with `r round(mean_ratios |> filter(Location == "IPM") |> select(mean_ratio),2)` (\ac{ipm}) and `r round(mean_ratios |> filter(Location == "Spannskamp") |> select(mean_ratio),2)` (Spannskamp).
 
-As there were ties in the Kolmogorov-Smirnov test, Shapiro-Wilk test was used (Table \ref{tab:shapiro}). The tests show, that only the sample of *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`).
+As there were ties in the Kolmogorov–Smirnov test, Shapiro–Wilk test was used (Table \ref{tab:shapiro}). The tests show, that only the sample of *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`).
 
 Again, normally distributed populations would have been preferred and more data collection is encouraged.
 
-The Levene test showed no homogeneity of variance, so Kruskal-Wallis test was used to compare the groups, an ANOVA to examine if it gives the same result, even though it's a parametric test.
+The Levene test showed no homogeneity of variance, so Kruskal–Wallis test was used to compare the groups, an ANOVA to examine if it gives the same result, even though it's a parametric test.
 
-The Kruskal-Wallis test and the ANOVA show, that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). According to the Mann-Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, table \ref{tab:wilcox}).
+The Kruskal–Wallis test and the ANOVA show, that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). According to the Mann–Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, table \ref{tab:wilcox}).
 
 Arithmetic means were calculated for comparison. However, because three of the four samples did not follow a normal distribution, the results should be interpreted with caution.
 
