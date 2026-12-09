@@ -373,7 +373,7 @@ Table \ref{tab:planetary_parameters} compares planetary (and other celestial bod
 
 **Aim.** This thesis aims to describe the outline of maple samara wings in a parameterised form that can serve as a starting point for designing technical samaras (see [Motivation](#motivation-space-exploration-landing-technologies-on-mars-and-other-bodies)).
 
-**Terminology.** In this thesis, **topology** refers mainly to the two-dimensional outline of the wing, formed by the leading edge, trailing edge and wing tip. **Optimisation** refers to the long-term aim of deriving improved technical samara designs. Natural outlines are not assumed to be functional optima; their potential advantage for autorotation remains a hypothesis for future work (see [Hypotheses](#hypotheses)).
+**Terminology.** In this thesis, **topology** refers mainly to the two-dimensional outline of the wing, formed by the leading edge, trailing edge and wing tip. **Optimisation** refers to the long-term aim of deriving improved technical samara designs. Natural outlines are not assumed to be functional optima; their potential advantage for autorotation remains a hypothesis for future work (see [Outlook](#outlook)).
 
 **Research questions.** (1) How do length, width and length-to-width ratio differ among the sampled trees? (2) Can the wing outline be described by cubic Bézier curves? (3) Can Mattheck's tensile triangles describe wing tips and veins?
 
@@ -971,6 +971,24 @@ kable(kruskal_table,
   label = "kruskal") |> kable_styling(latex_options = "HOLD_position")
 ```
 
+### Dunn's test
+
+```{r include=FALSE}
+library(FSA)
+dunn <- FSA::dunnTest(ratio ~ sample, data = my_data, method = "holm")
+```
+
+The Dunn's test (Table \ref{tab:dunn}) shows differences between all length-to-width ratios of all samples (*\acs{A} campestre* Botanischer Garten - *\acs{A} platanoides* Spannskamp: adjusted p = `r round(dunn$res$P.adj[2],4)`; other groups: adjusted p < 0.0001), except between the two locations of one species: *\acs{A} platanoides* \acs{ipm} and Spannskamp (adjusted p = `r round(dunn$res$P.adj[3],4)`).
+
+```{r echo=FALSE}
+kable(dunn$res, 
+  format = "latex",
+  booktabs = TRUE,
+  digits = 4,
+  caption = "Dunn's post hoc test (Holm-adjusted p-values)",
+  label = "dunn") |> kable_styling(latex_options = "HOLD_position")
+```
+
 ### Mann–Whitney *U* test
 
 ```{r echo=FALSE}
@@ -982,7 +1000,7 @@ wilcox <- wilcox.test(my_data_platanoides_IPM$ratio, my_data_platanoides_Spannsk
 wilcox_table <- data.frame(
   Method = wilcox$method,
   Statistic = unname(wilcox$statistic),
-  P_value = format.pval(wilcox$p.value, digits = 4)
+  P_value = format.pval(wilcox$p.value, digits = 3)
 )
 
 p_wilcox <- wilcox_table$P_value
