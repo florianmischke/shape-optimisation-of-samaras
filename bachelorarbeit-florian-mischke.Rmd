@@ -2303,7 +2303,7 @@ Based on the available measurements, the first trailing-edge amplitude appears t
 total <- results |> summarise(feret = mean(Feret*10, na.rm = FALSE), width = mean(maxWidth*10, na.rm = FALSE), n = n())
 ```
 
-With a mean total length of `r round(total$feret,2)` mm, a mean width of  `r round(total$width,2)` mm among all four species (n = `r total$n`), and a total wing length without tip of `r round(total_wing_length,2)` mm (Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}), those parameters give a design proposal for wings of artificial samaras.
+With a mean total length of `r round(total$feret,2)` mm, a mean width of  `r round(total$width,2)` mm among all four samples (n = `r total$n`), and a total wing length without tip of `r round(total_wing_length,2)` mm (Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}), those parameters give a design proposal for wings of artificial samaras.
 
 Although the method of tensile triangles could not reasonably be used to describe wing tips of maple samaras (see [Discussion > Tensile triangles after Mattheck](#tensile-triangles-after-mattheck-3)), the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve), to be able to complete the shape of an average samara wing. This is a design decision and not a consequence of scientific findings.
 
