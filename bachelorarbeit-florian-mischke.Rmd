@@ -556,9 +556,9 @@ Amplitudes of Bézier curves were calculated by using the first derivative: `slo
 
 ## FIJI measurements
 
-Figures \ref{fig:feret_width_three_acer_species}, \ref{fig:feret_width_two_platanoides_samples}, \ref{fig:feret_width_four_acer_samples}, \ref{fig:ratios_boxplot}, and \ref{fig:ratios_hist} show distributions of length and width measurements done by FIJI, as well as length/width ratios of those measurements.
+Figures \ref{fig:feret_width_three_acer_species}, \ref{fig:feret_width_four_acer_samples}, \ref{fig:ratios_boxplot}, and \ref{fig:ratios_hist} show distributions of length and width measurements done by FIJI, as well as length/width ratios of those measurements.
 
-Figure \ref{fig:feret_width_three_acer_species} compares length and width of three maple species, Figure \ref{fig:feret_width_two_platanoides_samples} compares two samples of *\acs{A} platanoides*, Figure \ref{fig:feret_width_four_acer_samples} shows these comparisons in one plot.
+Figure \ref{fig:feret_width_three_acer_species} compares length and width of three maple species, Figure \ref{fig:feret_width_four_acer_samples} splits the two samples of *\acs{A} platanoides* for comparitive purposes.
 
 ```{r echo=FALSE}
 results <- read.csv("data/2026-07-14--09-56--Results.csv")
@@ -625,7 +625,7 @@ my_data_longer |> ggplot(
   theme(axis.text.x = element_text(angle = 45, vjust = 1, hjust=1))
 ```
 
-```{r feret_width_two_platanoides_samples, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_two_platanoides_samples_label}\\textbf{Feret lengths and maximum widths of two samples of \\textit{A. platanoides}.}"}
+```{r feret_width_two_platanoides_samples, eval=FALSE, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_two_platanoides_samples_label}\\textbf{Feret lengths and maximum widths of two samples of \\textit{A. platanoides}.}"}
 my_data_longer |> filter(Species == "Acer platanoides") |> ggplot(
   mapping = aes(
     x = label,
