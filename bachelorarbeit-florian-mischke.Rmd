@@ -1261,10 +1261,7 @@ vlines = c(mean_lower_X,mean_upper_X)
 hlines = c(mean_lower_Y,mean_upper_Y)
 ```
 
-X- and Y-Coordinates of mean amplitudes have been calculated and drawn into a plot with transformed Bézier curves (Figure \ref{fig:bezier_curves_transformed_with_lines}).
-
-First amplitude (maximum): X = `r round(mean_upper_X,0)`; Y = `r round(mean_upper_Y,0)`\
-Second amplitude (minimum): X = `r round(mean_lower_X,0)`; Y = `r round(mean_lower_Y,0)`\
+The X- and Y-coordinates of the mean extrema were calculated and plotted together with the transformed Bézier curves (Figure \ref{fig:bezier_curves_transformed_with_lines}). The mean maximum is located at X = `r round(mean_upper_X,0)` \acs{px} and Y = `r round(mean_upper_Y,0)` \acs{px}, and the mean minimum at X = `r round(mean_lower_X,0)` \acs{px} and Y = `r round(mean_lower_Y,0)` \acs{px}.
 
 ```{r bezier_curves_transformed_with_lines, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Horizontal lines with mean amplitudes (dotted), vertical lines with mean x values of amplitudes (dashed).}"}
 # Kurven plotten
