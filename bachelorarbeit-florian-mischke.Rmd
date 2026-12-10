@@ -983,7 +983,7 @@ First positive results in experiments with tensile triangles (Figures \ref{fig:m
 
 ## Bézier curves
 
-Figures \ref{fig:geogebra_bezier} and \ref{fig:bezier_pseudoplatanus_affinity} shows that the shapes of all three maple species can be described by Bézier curves.
+Figures \ref{fig:geogebra_bezier} and \ref{fig:bezier_pseudoplatanus_affinity} show the Bézier curves of all three maple species.
 
 ### Trailing Edge
 
