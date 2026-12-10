@@ -1517,10 +1517,7 @@ variance_maxima_mm <- var(bezier_extrema$Y_upper / px_per_mm)
 variance_minima_mm <- var(bezier_extrema$Y_lower / px_per_mm)
 ```
 
-
-Variance of maxima: `r round(variance_maxima,2)` \acs{px}$^2$ $\widehat{=}$ `r round(variance_maxima_mm,2)` mm$^2$
-
-Variance of minima: `r round(variance_minima,2)` \acs{px}$^2$ $\widehat{=}$ `r round(variance_minima_mm,2)` mm$^2$
+The variance of the maxima is `r round(variance_maxima,2)` \acs{px}$^2$, which corresponds to `r round(variance_maxima_mm,2)` mm$^2$. For the minima, the variance is `r round(variance_minima,2)` \acs{px}$^2$, which corresponds to `r round(variance_minima_mm,2)` mm$^2$.
 
 #### Distances of mean amplitudes
 
@@ -1531,9 +1528,7 @@ amplitude_distance_horizontal_mm <- amplitude_distance_horizontal / px_per_mm
 amplitude_distance_vertical_mm <- amplitude_distance_vertical / px_per_mm
 ```
 
-Horizontal distance between mean amplitudes: `r round(amplitude_distance_horizontal, 0)` \acs{px} $\widehat{=}$ `r round(amplitude_distance_horizontal_mm, 1)` mm
-
-Vertical distance between mean amplitudes: `r round(amplitude_distance_vertical, 0)` \acs{px} $\widehat{=}$ `r round(amplitude_distance_vertical_mm, 1)` mm
+The horizontal distance between the mean amplitudes is `r round(amplitude_distance_horizontal, 0)` \acs{px} $\widehat{=}$ `r round(amplitude_distance_horizontal_mm, 1)` mm. The vertical distance between the mean amplitudes is `r round(amplitude_distance_vertical, 0)` \acs{px} $\widehat{=}$ `r round(amplitude_distance_vertical_mm, 1)` mm.
 
 #### Bézier formula
 
