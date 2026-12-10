@@ -983,7 +983,7 @@ First positive results in experiments with tensile triangles (Figures \ref{fig:m
 
 ## Bézier curves
 
-Figures \ref{fig:geogebra_bezier} and \ref{fig:bezier_pseudoplatanus_affinity} show the Bézier curves of all three maple species.
+Figures \ref{fig:geogebra_bezier} and \ref{fig:bezier_pseudoplatanus_affinity} show the Bézier curves of all three maple species. The curves are plotted in the same orientation in which the samaras were placed on the paper strip for photographing (see Figures \ref{fig:camera_setup} and \ref{fig:P1116384}).
 
 ### Trailing Edge
 
