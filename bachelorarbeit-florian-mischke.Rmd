@@ -1583,6 +1583,8 @@ $$
 
 ### Leading edge
 
+Figure \ref{fig:bezier_mean_curve_le} shows the same process as seen in Figures \ref{fig:bezier_curves_3species_raw} - \ref{fig:bezier_mean_curve}, but with leading-edge data.
+
 ```{r}
 data_curve_points_le <- read.csv("svg/le/svg_points.csv")
 data_curve_points_le_merged <- data_curve_points_le |> mutate(
@@ -1930,6 +1932,168 @@ grid.arrange(
   plot_bezier_df_le_mean_curve + labs(tag = "(E)") + theme(plot.tag = element_text(size = 8),plot.tag.position = c(0.01, 1)), ncol = 1.2)
 ```
 
+Figure \ref{fig:bezier_mean_curve_le2} shows every leading-edge mean curve: by species and across all species.
+
+```{r bezier_mean_curve_le2, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Mean leading-edge curve (black) calculated by means of control points of transformed data.} Mean curves of \\textit{A. campestre} (red), \\textit{A. platanoides} (green) and \\textit{A. pseudoplatanus} (blue)."}
+mean_curve_points_le <- data_curve_points_le_transformed |> 
+  group_by(Point) |>
+  summarise(
+    X = mean(X, na.rm = TRUE),
+    Y = mean(Y, na.rm = TRUE),
+    .groups = "drop"
+  ) 
+
+mean_curve_points_campestre_le <- data_curve_points_le_transformed |> filter(Species == "Acer campestre") |> 
+  group_by(Point) |>
+  summarise(
+    X = mean(X, na.rm = TRUE),
+    Y = mean(Y, na.rm = TRUE),
+    .groups = "drop"
+  ) 
+
+mean_curve_points_platanoides_le <- data_curve_points_le_transformed |> filter(Species == "Acer platanoides") |> 
+  group_by(Point) |>
+  summarise(
+    X = mean(X, na.rm = TRUE),
+    Y = mean(Y, na.rm = TRUE),
+    .groups = "drop"
+  ) 
+
+mean_curve_points_pseudoplatanus_le <- data_curve_points_le_transformed |> filter(Species == "Acer pseudoplatanus") |> 
+  group_by(Point) |>
+  summarise(
+    X = mean(X, na.rm = TRUE),
+    Y = mean(Y, na.rm = TRUE),
+    .groups = "drop"
+  ) 
+
+mean_curve_le <- mean_curve_points_le |> group_modify(~ {
+
+    # Kontrollpunkte A, B, C, D
+    # Jede Zeile = ein Kontrollpunkt
+    control_points <- as.matrix(.x[, c("X", "Y")])
+
+    # Parameter t
+    t <- seq(0, 1, length.out = 100)
+
+    # Kubische Bézier-Kurve aus 4 Kontrollpunkten
+    curve <- bezier(
+      t = t,
+      p = control_points
+    )
+
+    # Als Dataframe zurückgeben
+    data.frame(
+      t = t,
+      X = curve[, 1],
+      Y = curve[, 2]
+    )
+  }) |> 
+  ungroup()
+
+mean_curve_campestre_le <- mean_curve_points_campestre_le |> group_modify(~ {
+
+    # Kontrollpunkte A, B, C, D
+    # Jede Zeile = ein Kontrollpunkt
+    control_points <- as.matrix(.x[, c("X", "Y")])
+
+    # Parameter t
+    t <- seq(0, 1, length.out = 100)
+
+    # Kubische Bézier-Kurve aus 4 Kontrollpunkten
+    curve <- bezier(
+      t = t,
+      p = control_points
+    )
+
+    # Als Dataframe zurückgeben
+    data.frame(
+      t = t,
+      X = curve[, 1],
+      Y = curve[, 2]
+    )
+  }) |> 
+  ungroup()
+
+mean_curve_platanoides_le <- mean_curve_points_platanoides_le |> group_modify(~ {
+
+    # Kontrollpunkte A, B, C, D
+    # Jede Zeile = ein Kontrollpunkt
+    control_points <- as.matrix(.x[, c("X", "Y")])
+
+    # Parameter t
+    t <- seq(0, 1, length.out = 100)
+
+    # Kubische Bézier-Kurve aus 4 Kontrollpunkten
+    curve <- bezier(
+      t = t,
+      p = control_points
+    )
+
+    # Als Dataframe zurückgeben
+    data.frame(
+      t = t,
+      X = curve[, 1],
+      Y = curve[, 2]
+    )
+  }) |> 
+  ungroup()
+
+mean_curve_pseudoplatanus_le <- mean_curve_points_pseudoplatanus_le |> group_modify(~ {
+
+    # Kontrollpunkte A, B, C, D
+    # Jede Zeile = ein Kontrollpunkt
+    control_points <- as.matrix(.x[, c("X", "Y")])
+
+    # Parameter t
+    t <- seq(0, 1, length.out = 100)
+
+    # Kubische Bézier-Kurve aus 4 Kontrollpunkten
+    curve <- bezier(
+      t = t,
+      p = control_points
+    )
+
+    # Als Dataframe zurückgeben
+    data.frame(
+      t = t,
+      X = curve[, 1],
+      Y = curve[, 2]
+    )
+  }) |> 
+  ungroup()
+
+# Kurven plotten
+bezier_df_le_transformed <- bezier_df_le_transformed |>
+  group_by(Species) |> mutate(
+    n = n_distinct(FileName.x),
+    label = paste0(Species,'\nn = ',n)
+  )
+
+plot_bezier_df_le_mean_curve2 <- ggplot() +
+  geom_path(data = bezier_df_le_transformed,
+            aes(x = X, y = Y, group = FileName.x, color = label, linetype = factor(Sample)),
+            linewidth = 0.5, alpha = 0.25) +
+  geom_path(data = mean_curve_le,
+            aes(x = X, y = Y), color = "black", linewidth = 1, alpha = 0.75) +
+  geom_path(data = mean_curve_campestre_le,
+            aes(x = X, y = Y), color = "red", linewidth = 0.5, alpha = 0.75) +
+  geom_path(data = mean_curve_platanoides_le,
+            aes(x = X, y = Y), color = "green", linewidth = 0.5, alpha = 0.75) +
+  geom_path(data = mean_curve_pseudoplatanus_le,
+            aes(x = X, y = Y), color = "blue", linewidth = 0.5, alpha = 0.75) +
+  coord_equal() +
+  scale_x_continuous(name = "Length (pixel)") +
+  scale_y_continuous(name = "Width (pixel)") +
+  theme_minimal() +
+  theme(legend.position = 'bottom') +
+  guides(linetype = "none") +
+  scale_linetype_manual(
+    values = v_linetypes
+  )
+plot_bezier_df_le_mean_curve2
+```
+
 ```{r}
 v_le <- c(
   setNames(round(mean_curve_points_le$X, 3), paste0(mean_curve_points_le$Point, "_X")),
@@ -1937,7 +2101,7 @@ v_le <- c(
 )
 ```
 
-Put into a Bézier formula (Formula \ref{mean_bezier_le}):
+A Bézier formula (Formula \ref{mean_bezier_le}) shows the mathematic representation of the leading-edge Bézier curve:
 
 $$
 \begin{equation}
