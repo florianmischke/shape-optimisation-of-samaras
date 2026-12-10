@@ -554,6 +554,8 @@ Amplitudes of Bézier curves were calculated by using the first derivative: `slo
 
 # Results
 
+In total, 256 samaras from four samples were measured. Bézier curves were fitted to six samaras per species. All values in pixels can be converted to millimetres with 36.43 px mm$^{-1}$ (1457.0 px = 40 mm).
+
 ## FIJI measurements
 
 Figures \ref{fig:feret_width_three_acer_species}, \ref{fig:feret_width_four_acer_samples}, \ref{fig:ratios_boxplot}, and \ref{fig:ratios_hist} show distributions of length and width measurements done by FIJI, as well as length/width ratios of those measurements.
@@ -796,7 +798,11 @@ mean_ratios <- my_data |> group_by(Species, Location) |> summarise(
 )
 
 tbl_mean_ratios <- mean_ratios
+```
 
+Mean length-to-width ratios ranged from `r round(tbl_mean_ratios$mean_ratio[1],3)` (*\acs{A} campestre*) to `r round(tbl_mean_ratios$mean_ratio[4],3)` (*\acs{A} pseudoplatanus*), with the two *\acs{A} platanoides* samples in between (Spannskamp `r round(tbl_mean_ratios$mean_ratio[3],3)`, IPM `r round(tbl_mean_ratios$mean_ratio[2],3)`; Table \ref{tab:mean_ratios}). The ranking of ratios differs from the ranking of lengths: Spannskamp samaras were the longest but had a lower ratio than IPM samaras.
+
+```{r}
 colnames(tbl_mean_ratios)[3] <- "Mean ratio"
 colnames(tbl_mean_ratios)[4] <- "Sample size (n)"
 
@@ -808,8 +814,8 @@ kable(tbl_mean_ratios,
   digits = 3) |> kable_styling(
     latex_options = c("HOLD_position")
   )
-
 ```
+
 
 ### Shapiro–Wilk test
 
@@ -979,7 +985,7 @@ kable(wilcox_table,
 
 ## Tensile triangles after Mattheck
 
-No positive results were obtained from the experiments with tensile triangles; the attempts were discontinued (see [Discussion](#tensile-triangles-after-mattheck-3)). Figures \ref{fig:mattheck1} and \ref{fig:mattheck_vein} show two of these attempts as examples.
+No positive results were obtained from the experiments with tensile triangles; the attempts were discontinued (see [Discussion](#tensile-triangles-after-mattheck-3)), so no results are reported. Figures \ref{fig:mattheck1} and \ref{fig:mattheck_vein} show two of these attempts as examples.
 
 ## Bézier curves
 
@@ -998,7 +1004,9 @@ data_curve_points_merged <- data_curve_points |> mutate(
 )
 ```
 
-Figure \ref{fig:bezier_curves_3species_raw} shows 18 Bézier curves of samples of samaras (six per species) in one plot.
+Figures \ref{fig:bezier_curves_3species_raw}–\ref{fig:bezier_curves_transformed} show the trailing-edge curves of the 18 samaras. All curves follow a S-shaped course: a rise to a maximum, a decrease to a minimum and a final rise to the end point.
+
+Figure \ref{fig:bezier_curves_3species_raw} shows curves generated from the raw data.
 Figure \ref{fig:bezier_curves_3species} shows these curves with a common starting point for better comparison of lengths and amplitude.
 With common starting and end points, thus equal lengths, the samara's topologies can be compared (Figure \ref{fig:bezier_curves_transformed}).
 
@@ -2180,7 +2188,7 @@ total_wing_length_v <- c(
 total_wing_length <- (max(total_wing_length_v) - min(total_wing_length_v)) / px_per_mm
 ```
 
-```{r bezier_mean_curves_both_edges_with_measurements, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap=paste("\\textbf{Plots of leading and trailing edge mean bezier curves.} Distances between leading edge and upper amplitude of trailing edge as well as leading edge and lower amplitude of trailing edge were drawn in. Total wing length (without tip):", round(total_wing_length,2),"mm.")}
+```{r bezier_mean_curves_both_edges_with_measurements, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading and trailing edge mean bezier curves.} Distances between leading edge and upper amplitude of trailing edge as well as leading edge and lower amplitude of trailing edge were drawn in."}
 target_upper <- data.frame(
   X = mean_upper_X,
   Y = approx(x = mean_curve_le$X, y = mean_curve_le$Y, xout = mean_upper_X)$y
@@ -2218,6 +2226,8 @@ plot_bezier_df_mean_curves +
   annotate("text", x = (mean_lower_X+mean_upper_X)/2, y = (3*target_upper$Y+mean_upper_Y)/4, label = label_horizontal)
   
 ```
+
+The combined mean curves enclose a wing outline of `r round(total_wing_length,1)` mm length (without tip). The distance between leading and trailing edge is `r label_upper` at the first and `r label_lower` at the second trailing-edge extremum and the extrema lie `r label_horizontal` apart (Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}).
 
 ```{r complete_samara, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Suggestion for a complete artificial samara wing.} Average mean curves (red) and fitted tensile triangle curve (blue). Scales have been omitted because this suggestion was created manually."}
 t <- seq(0, 1, length=100)
