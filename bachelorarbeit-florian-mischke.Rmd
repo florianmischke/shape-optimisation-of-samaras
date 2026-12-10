@@ -434,7 +434,7 @@ The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Buil
 
 ## Geometry experiments in GeoGebra and Affinity
 
-### Tensile triangles
+### Tensile triangles after Mattheck
 
 For experiments with tensile triangles on maple fruits, photos of samples were selected randomly, then [uniaxial](#uniaxial-loading) and [biaxial](#biaxial-loading) methods were attempted in GeoGebra.
 In the uniaxial attempt, a straight line was drawn at the \ac{le} and a line perpendicular to that, touching the tip. Tensile triangles were then drawn into the right angle (compare with Figure \ref{fig:mattheck_tensile_triangles} E-F).
@@ -979,7 +979,7 @@ kable(wilcox_table,
 
 ## Tensile triangles after Mattheck
 
-First positive results in experiments with tensile triangles (Figures \ref{fig:mattheck_vein} and \ref{fig:mattheck1}) could not be reproduced.
+No positive results were obtained from the experiments with tensile triangles; the attempts were discontinued (see [Discussion](#tensile-triangles-after-mattheck-3)). Figures \ref{fig:mattheck1} and \ref{fig:mattheck_vein} show two of these attempts as examples.
 
 ## Bézier curves
 
@@ -2284,7 +2284,9 @@ Arithmetic means were calculated for comparison. However, because three of the f
 
 ## Tensile triangles after Mattheck
 
-The method of tensile triangles, uniaxial as well as biaxial, could not reasonably be used to describe wing veins nor wing tips of maple samaras, as the first successful attempts could not be reproduced. To complete the shape of an average samara wing, the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve).
+Tensile triangles were fitted by hand to the wing tip and to wing veins of two randomly selected samples, using the uniaxial and biaxial method (see [Methods](#tensile-triangles-after-mattheck-1)). The first attempts, on a wing tip of *\acs{A} platanoides* (Figure \ref{fig:mattheck1}) and on a vein of *\acs{A} pseudoplatanus* (Figure \ref{fig:mattheck_vein}), gave a good fit; for the wing tip, the two angles at the angle bisector were nearly equal (18.56° and 18.34°). When the procedure was repeated on ten further samples, no comparable fit was obtained. A fit was judged visually; no quantitative criterion was applied. The first results could therefore not be reproduced, and the method was not used to describe the wing outline.
+
+The method of tensile triangles could not reasonably be used to describe wing veins nor wing tips of maple samaras, as the first successful attempts could not be reproduced. To complete the shape of an average samara wing, the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve).
 
 ## Bézier curves
 
