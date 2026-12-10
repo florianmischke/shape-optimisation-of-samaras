@@ -507,7 +507,7 @@ rownames(p) <- c("A","B","C","D")
 In the development of this method, the first attempt (Figure \ref{fig:geogebra_bezier} (C)) gave the **relative** control points A (`r p["A",]`), B (`r p["B",]`), C (`r p["C",]`), and D (`r p["D",]`) (Table \ref{tab:control_points}).
 
 ```{r}
-kable(p, format = "latex", booktabs = TRUE, caption = "Control points of first attempt of bezier curve on sample of \\textit{A. pseudoplatanus}.", label = "control_points") |> kable_styling(latex_options = "HOLD_position")
+kable(p, format = "latex", booktabs = TRUE, caption = "Control points of first attempt of Bézier curve on sample of \\textit{A. pseudoplatanus}.", label = "control_points") |> kable_styling(latex_options = "HOLD_position")
 ```
 
 Control points put into a cubic Bézier formula (\ref{bezier_dummy}), it shows as follows:
@@ -560,7 +560,7 @@ In total, 256 samaras from four samples were measured. Bézier curves were fitte
 
 Figures \ref{fig:feret_width_three_acer_species}, \ref{fig:feret_width_four_acer_samples}, \ref{fig:ratios_boxplot}, and \ref{fig:ratios_hist} show distributions of length and width measurements done by FIJI, as well as length/width ratios of those measurements.
 
-Figure \ref{fig:feret_width_three_acer_species} compares length and width of three maple species, Figure \ref{fig:feret_width_four_acer_samples} splits the two samples of *\acs{A} platanoides* for comparitive purposes.
+Figure \ref{fig:feret_width_three_acer_species} compares length and width of three maple species, Figure \ref{fig:feret_width_four_acer_samples} splits the two samples of *\acs{A} platanoides* for comparative purposes.
 
 ```{r echo=FALSE}
 results <- read.csv("data/2026-07-14--09-56--Results.csv")
@@ -1538,7 +1538,7 @@ The horizontal distance between the mean amplitudes is `r round(amplitude_distan
 #### Bézier formula
 
 ```{r}
-kable(mean_curve_points, format = "latex", booktabs = TRUE, caption = "Control points of mean bezier curve", label = "mean_curve_points") |> kable_styling(latex_options = "HOLD_position")
+kable(mean_curve_points, format = "latex", booktabs = TRUE, caption = "Control points of mean Bézier curve", label = "mean_curve_points") |> kable_styling(latex_options = "HOLD_position")
 ```
 
 ```{r}
@@ -1864,7 +1864,7 @@ plot_bezier_df_le_transformed2 <- bezier_df_le_transformed |> group_by(Species) 
   )
 ```
 
-```{r bezier_mean_curve_le, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading edge bezier curves.} (A) raw data; (B) data adjusted to common origin; (C) transformed data; (D) mean amplitude; (E) Mean curve (red) calculated by means of control points of transformed data."}
+```{r bezier_mean_curve_le, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading edge Bézier curves.} (A) raw data; (B) data adjusted to common origin; (C) transformed data; (D) mean amplitude; (E) Mean curve (red) calculated by means of control points of transformed data."}
 mean_curve_points_le <- data_curve_points_le_adjusted |> 
   group_by(Point) |>
   summarise(
@@ -2101,7 +2101,7 @@ v_le <- c(
 )
 ```
 
-A Bézier formula (Formula \ref{mean_bezier_le}) shows the mathematic representation of the leading-edge Bézier curve:
+A Bézier formula (Formula \ref{mean_bezier_le}) shows the mathematical representation of the leading-edge Bézier curve:
 
 $$
 \begin{equation}
@@ -2149,7 +2149,7 @@ ggplot() +
   )
 ```
 
-```{r bezier_mean_curves_both_edges, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading and trailing edge mean bezier curves.}"}
+```{r bezier_mean_curves_both_edges, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading and trailing edge mean Bézier curves.}"}
 plot_bezier_df_mean_curves_raw <- ggplot() +
   geom_path(data = mean_curve,
             aes(x = X, y = Y), color = "red", linewidth = 1) +
@@ -2271,7 +2271,7 @@ The samaras of *\acs{A} campestre* and *\acs{A} pseudoplatanus*, with mean Feret
 
 As for the measurement method, the transition between the seed and the wing is not always consistent: sometimes it is clearly defined, and sometimes it is a gradual transition. To avoid inaccuracy in the automated measurement, the entire fruit was measured in FIJI. However, this was not possible for the fitting of the bezier curves as the goal was to characterize the curve of the wing and not the whole samara. 
 
-The Fiji macro used in this work was written by the author with generative AI support and the code has not yet been peer-reviewed. To check its reliability, a random subset of measurements was cross-checked manually. Time constraints prevented a full cross-check, so undetected errors cannot be ruled out. Cross-checking all measurements in future work would further strengthen confidence in the results.
+The FIJI macro used in this work was written by the author with generative AI support and the code has not yet been peer-reviewed. To check its reliability, a random subset of measurements was cross-checked manually. Time constraints prevented a full cross-check, so undetected errors cannot be ruled out. Cross-checking all measurements in future work would further strengthen confidence in the results.
 
 Two photos of *\acs{A} campestre* could not be measured by the macro, therefore sample size in plots differs from the number of photographs taken.
 
@@ -2317,7 +2317,7 @@ With a mean total length of `r round(total$feret,2)` mm, a mean width of  `r rou
 
 Although the method of tensile triangles could not reasonably be used to describe wing tips of maple samaras (see [Discussion > Tensile triangles after Mattheck](#tensile-triangles-after-mattheck-3)), the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve), to be able to complete the shape of an average samara wing. This is a design decision and not a consequence of scientific findings.
 
-With the absence of the seed (or nutlet), the samara design is incomplete. In addition, due to the angle of attachment of the seed to the wing, the abstracted leading edge is shorter then the abstracted trailing edge. Experiments involving the addition of a payload are encouraged. The leading edge should be thicker than the remainder of the wing to provide the necessary counterweight, as shown in Figure \ref{fig:Liu_et_al__msi_rotochute}.
+With the absence of the seed (or nutlet), the samara design is incomplete. In addition, due to the angle of attachment of the seed to the wing, the abstracted leading edge is shorter than the abstracted trailing edge. Experiments involving the addition of a payload are encouraged. The leading edge should be thicker than the remainder of the wing to provide the necessary counterweight, as shown in Figure \ref{fig:Liu_et_al__msi_rotochute}.
 
 ## Comparing results to literature
 
