@@ -2284,9 +2284,7 @@ Arithmetic means were calculated for comparison. However, because three of the f
 
 ## Tensile triangles after Mattheck
 
-Tensile triangles were fitted by hand to the wing tip and to wing veins of two randomly selected samples, using the uniaxial and biaxial method (see [Methods](#tensile-triangles-after-mattheck-1)). The first attempts, on a wing tip of *\acs{A} platanoides* (Figure \ref{fig:mattheck1}) and on a vein of *\acs{A} pseudoplatanus* (Figure \ref{fig:mattheck_vein}), gave a good fit; for the wing tip, the two angles at the angle bisector were nearly equal (18.56° and 18.34°). When the procedure was repeated on ten further samples, no comparable fit was obtained. A fit was judged visually; no quantitative criterion was applied. The first results could therefore not be reproduced, and the method was not used to describe the wing outline.
-
-The method of tensile triangles could not reasonably be used to describe wing veins nor wing tips of maple samaras, as the first successful attempts could not be reproduced. To complete the shape of an average samara wing, the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve).
+Tensile triangles were fitted by hand to the wing tip and to wing veins of two randomly selected samples, using the uniaxial and biaxial method (see [Methods](#tensile-triangles-after-mattheck-1)). The first attempts, on a wing tip of *\acs{A} platanoides* (Figure \ref{fig:mattheck1}) and on a vein of *\acs{A} pseudoplatanus* (Figure \ref{fig:mattheck_vein}), gave a promising fit. When the procedure was repeated on ten further samples, no comparable fit was obtained. A fit was judged visually and no quantitative criterion was applied. The first results could therefore not be reproduced, and the method was not used to describe the wing outline.
 
 ## Bézier curves
 
@@ -2309,6 +2307,8 @@ total <- results |> summarise(feret = mean(Feret*10, na.rm = FALSE), width = mea
 ```
 
 With a mean total length of `r round(total$feret,2)` mm, a mean width of  `r round(total$width,2)` mm among all four species (n = `r total$n`), and a total wing length without tip of `r round(total_wing_length,2)` mm (Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}), those parameters give a design proposal for wings of artificial samaras.
+
+Although the method of tensile triangles could not reasonably be used to describe wing tips of maple samaras (see [Discussion > Tensile triangles after Mattheck](#tensile-triangles-after-mattheck-3)), the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve), to be able to complete the shape of an average samara wing. This is a design decision and not a consequence of scientific findings.
 
 With the absence of the seed (or nutlet), the samara design is incomplete. In addition, due to the angle of attachment of the seed to the wing, the abstracted leading edge is shorter then the abstracted trailing edge. Experiments involving the addition of a payload are encouraged. The leading edge should be thicker than the remainder of the wing to provide the necessary counterweight, as shown in Figure \ref{fig:Liu_et_al__msi_rotochute}.
 
