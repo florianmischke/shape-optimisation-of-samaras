@@ -533,7 +533,7 @@ $$
 \label{bezier_dummy}\end{equation}
 $$
 
-With the R package `bezier`, a Bézier curve can be drawn in `ggplot` (Figure \ref{fig:bezier_curve_simulation}). Using the control points, the `bezier(t=t, p=p)` function (`t`: sequence from 1 to 100, `p`: matrix of control points) generates a 100 points (`t`) to be plotted (`geom_line`).
+With the R package `bezier`, a Bézier curve can be drawn in `ggplot` (Figure \ref{fig:bezier_curve_simulation}). Using the control points, the `bezier(t=t, p=p)` function (`t`: sequence from 0 to 1, `p`: matrix of control points) generates 100 points (`t`) to be plotted (`geom_line`).
 
 ```{r bezier_curve_simulation, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation} of first attempt on sample of \\textit{A. pseudoplatanus}."}
 
