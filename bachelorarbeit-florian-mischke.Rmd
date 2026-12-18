@@ -140,7 +140,7 @@ geboren am \\
 
 # Abstract
 
-Samaras are a fascinating phenomenon observable in nature and inspire researchers and engineers to mimic them in technology, \acs{eg} space travel. Their behaviour as autorotating diaspores is well-examined, yet quantitative descriptions of wing-outline topology remain limited. For the first time, samara topology is examined by utilizing Bézier curves and tensile triangles. At least 50 samples each of four trees of three native German maple species were collected, photographed under standardized conditions, and examined with graphics software FIJI and Affinity. The samples of *Acer campestre*, *\acs{A} platanoides* and *\acs{A} pseudoplatanus* differ in length-to-width ratio, and their wing outlines can be described by average Bézier curves; tensile-triangle models could not be used reliably. The significance of these findings remains to be studied, but this work provides a basis for parameterized design of biomimetic samaras. Future work should test whether variation in these parameters affects autorotation, descent rate, and dispersal performance in physical prototypes.
+Samaras are a fascinating phenomenon observable in nature and inspire researchers and engineers to mimic them in technology, \acs{eg} space travel. Their behaviour as autorotating diaspores is well-examined, yet quantitative descriptions of wing-outline topology remain limited. For the first time, samara topology is examined by utilizing Bézier curves and tensile triangles. At least 50 samples each of four trees of three native German maple species were collected, photographed under standardized conditions, and examined with graphics software FIJI and Affinity. The samples of *Acer campestre*, *\acs{A} platanoides* and *\acs{A} pseudoplatanus* differ in length-to-width ratio, and their wing outlines can be described by average Bézier curves; tensile-triangle models could not be used reliably. The significance of these findings remains to be studied, but this work provides a basis for parameterised design of biomimetic samaras. Future work should test whether variation in these parameters affects autorotation, descent rate, and dispersal performance in physical prototypes.
 
 **Zusammenfassung:** Samaras (Flügelnussfrüchte) sind ein faszinierendes Phänomen in der Natur, das Forschende sowie Ingenieur\*innen dazu inspiriert, sie in der Technik nachzuahmen, z. B. in der Raumfahrt. Ihr Verhalten als autorotierende Diasporen ist gut untersucht, doch quantitative Beschreibungen der Topologie der Flügelumrisse sind nach wie vor begrenzt. Zum ersten Mal wird die Topologie von Samaras unter Verwendung von Bézier-Kurven und Zugdreiecken untersucht. Von vier Bäumen dreier heimischer Ahornarten wurden jeweils mindestens 50 Exemplare gesammelt, unter standardisierten Bedingungen fotografiert und mit den Grafikprogrammen FIJI und Affinity untersucht. Die Exemplare von *Acer campestre*, *\acs{A} platanoides* und *\acs{A} pseudoplatanus* unterscheiden sich im Verhältnis von Länge zu Breite und ihre Flügelumrisse lassen sich anhand durchschnittlicher Bézier-Kurven beschreiben; Modelle mit Zugdreiecken konnten nicht zuverlässig verwendet werden. Die Bedeutung dieser Ergebnisse muss noch untersucht werden, doch diese Arbeit liefert eine Grundlage für die parametrisierte Konstruktion bionischer Samaras. Zukünftige Arbeiten sollten prüfen, ob Variationen dieser Parameter die Autorotation, die Fallgeschwindigkeit und die Ausbreitungsleistung bei physikalischen Prototypen beeinflussen.
 
@@ -169,7 +169,7 @@ When looking at samaras flying or rather falling while autorotating thus slowing
 
 Figure \ref{fig:samara_collage} (A) shows what samaras consist of, using *Tipuana tipu* (not a species of maple) as an example.\
 Substantial work has already been carried out in this area. Liu et al [-@liu_maple-seed-inspired_2026] designed an abstracted rectangular artificial samara, which they call *\ac{msi} rotochute*, claiming it had better efficacy than a natural maple seed (Figure \ref{fig:Liu_et_al__msi_rotochute}). The maple samara's leading edge was replaced by a counterweight, the seed (or *root* as seen in Figure \ref{fig:Liu_et_al__msi_rotochute}) by the *payload*.
-Nave et al [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:samara_collage} (B)).
+Nave et al. [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:samara_collage} (B)).
 
 ```{r samara_collage, echo=FALSE, out.width="100%", fig.align="left", fig.cap="\\textbf{Samaras and their potential use in biomimetics.} (A) Parts of a samara, using \\textit{Tipuana tipu} as an example: \\textbf{seed} at the bottom, sometimes referred to as \\textit{root}; \\textbf{rib} on the left side, referred to from here on as \\textit{leading edge}; \\textbf{wing} on the right side. (B) 3D-printed samaras and their natural counterparts Norway maple (left) and Silver maple (right). (C) Leading-edge vortex over the upper side and near the base of an autorotating samara."}
 knitr::include_graphics("img/introduction/samara_collage.png")
@@ -198,7 +198,7 @@ knitr::include_graphics(
 ```
 \vspace{-2em} \small Images modified from: [@roloff_enzyklopaholzgewachse_2014]
 
-All *Acer* fruits are schizocarp: when ripe, the individual carpels separate along their sutures and break down into single-seeded, nut-like, winged mericarps  [@schmeil_flora_2024] - the two (or, less commonly, three) samaras.
+All *Acer* fruits are schizocarps: when ripe, the individual carpels separate along their sutures and break down into single-seeded, nut-like, winged mericarps  [@schmeil_flora_2024] - the two (or, less commonly, three) samaras.
 All three maple species in this study are *incompletely monoecious*; the flowers are hermaphroditic or functionally unisexual, while rudiments of the opposite sex are usually present [@schmeil_flora_2024].
 
 Roloff et al. provide a detailed, in-depth description of the three maple species, among other trees. Here is an excerpt of the most valuable information for this thesis.
@@ -222,7 +222,7 @@ The fruits have a thousand-grain weight (without wings) of 120 to 150 g [@roloff
 *\acs{A} pseudoplatanus* occurs in gorge forests and mountain forests, but in some areas it is only naturalized and is used as forest, park, or street tree [@schmeil_flora_2024]. It presents as tree, blossoms April to May, usually up to 25 (sometimes up to 30) m high [@schmeil_flora_2024].
 In lowland areas, it can live to be between 150 years old, and 400-500 (up to 600) years in mountain areas, flowers start to develop at an age of about 30 years [@roloff_enzyklopaholzgewachse_2014]. 
 
-The inflorescence is racemose with 40.000–170.000 fruits per 40 year old tree [@roloff_enzyklopaholzgewachse_2014]. The samara's wings get to be 3-6 cm long and have a usually distinctly rounded trailing edge [@roloff_enzyklopaholzgewachse_2014]. The samaras are always connected in pairs on the tree, forming an acute to right angle with each other [@roloff_enzyklopaholzgewachse_2014].
+The inflorescence is racemose with 40,000–170,000 fruits per 40 year old tree [@roloff_enzyklopaholzgewachse_2014]. The samara's wings get to be 3-6 cm long and have a usually distinctly rounded trailing edge [@roloff_enzyklopaholzgewachse_2014]. The samaras are always connected in pairs on the tree, forming an acute to right angle with each other [@roloff_enzyklopaholzgewachse_2014].
 
 The fruits have a thousand-grain weight of 800 g, the average fruit weight is 128 mg and consists of 63% embryo, 22% pericarp, and 14% wing [@roloff_enzyklopaholzgewachse_2014].
 
@@ -265,7 +265,7 @@ Prof. Dr. Claus Mattheck of the \ac{kit} discovered that the shapes of many biol
 \end{quote}
 \hfill [&ndash; [@mattheck_pauli_2018]]{style="float:right"}\
 
-Shapes following the tensile triangles curve have shown to reduce stress in notches [@mattheck_pauli_2018] and allow for efficient use of \enquote{building material} (\acs{eg} wood), and thereby suggesting nature's optimized architecture through evolution. As well as structures in which the tensile triangles are on the inside (Figure \ref{fig:mattheck_tensile_triangles} A-D), there are also those in which the tensile triangles can be drawn on the outside (Figure \ref{fig:mattheck_tensile_triangles} E-F).
+Shapes following the tensile triangles curve have been shown to reduce stress in notches [@mattheck_pauli_2018] and allow for efficient use of \enquote{building material} (\acs{eg} wood), and thereby suggesting nature's optimised architecture through evolution. As well as structures in which the tensile triangles are on the inside (Figure \ref{fig:mattheck_tensile_triangles} A-D), there are also those in which the tensile triangles can be drawn on the outside (Figure \ref{fig:mattheck_tensile_triangles} E-F).
 
 ### Uniaxial loading
 
@@ -306,7 +306,7 @@ $$
 $$
 
 To the author's knowledge, describing samaras by Bézier curves has not yet been attempted.
-Sun et al designed microfliers by drawing Bézier curves at pappi [@sun_adaptive_2025].
+Sun et al. designed microfliers by drawing Bézier curves at pappi [@sun_adaptive_2025].
 
 ```{r basic_bezier, echo=FALSE, out.width="85%", fig.align="left", fig.cap="\\textbf{Simple cubic Bézier curve} with four control points in GeoGebra. Source: geogebra.org"}
 knitr::include_graphics("img/introduction/basic_bezier.png")
@@ -314,18 +314,18 @@ knitr::include_graphics("img/introduction/basic_bezier.png")
 
 ## Motivation: space exploration / landing technologies on Mars and other bodies
 
-By simulating autorotational descent on multiple celestial bodies, Riegler et al came to the conclusion that \enquote{autorotation is not well suited to land large payloads on [Mars]} [@riegler_comparison_2025]. The simulation used vehicle parameters of 1000kg and a 4 rotor blade design. Experiments done in a drop tower at [\acs{zarm}](https://www.zarm.uni-bremen.de/en/) (\acl{zarm}) showed that samaras get into stable autorotation in a Mars-like atmosphere [@reinersmann_analysis_2026{}, not yet published].
+By simulating autorotational descent on multiple celestial bodies, Riegler et al came to the conclusion that \enquote{autorotation is not well suited to land large payloads on [Mars]} [@riegler_comparison_2025]. The simulation used vehicle parameters of 1000 kg and a 4 rotor blade design. Experiments done in a drop tower at [\acs{zarm}](https://www.zarm.uni-bremen.de/en/) (\acl{zarm}) showed that samaras get into stable autorotation in a Mars-like atmosphere [@reinersmann_analysis_2026{}, not yet published].
 
 **Body**          **Mass** [$kg$]   **Diameter** [$km$]   **Gravity** [$m/s^2$]
 ---------  ----------------------  --------------------  ----------------------
 Earth        $5.97 \cdot 10^{24}$                12,756                     9.8
-Mars        $0.642 \cdot 10^{24}$                  6792                     3.7
+Mars        $0.642 \cdot 10^{24}$                 6,792                     3.7
 Venus        $4.87 \cdot 10^{24}$                12,104                     8.9
 Titan$^1$   $0.135 \cdot 10^{24}$               5,149.4                     1.4
       
 : Celestial body parameters [@noauthor_planetary_nodate]; [1] [@riegler_comparison_2025].  {#tab:planetary_parameters .class key="value"}
 
-Table \ref{tab:planetary_parameters} compares planetary (and other celestial body) parameters, Figure \ref{fig:atmospheric_density_comparison} compares atmospheric density among planets and Titan. These parameters greatly impact samara behavior.
+Table \ref{tab:planetary_parameters} compares planetary (and other celestial body) parameters, Figure \ref{fig:atmospheric_density_comparison} compares atmospheric density among planets and Titan. These parameters greatly impact samara behaviour.
 
 ## Aim, terminology and research questions
 
@@ -392,7 +392,7 @@ All samples were gathered between June 22nd and June 28th 2026.
 ## Photos for measuring and geometry experiments
 
 An A3 sheet of millimeter paper was placed on the ground and secured with transparent sticky tape. A 10x4 cm cutout of white printer paper was taped on it. One samara at a time was placed on that paper and a sticky note with date/time and species name was placed below.\
-A digital camera (Panasonic Lumix G, Model No. DC-FZ100002) was secured on a tripod stand at maximum height, pointed down and leveled via spirit level. Distance from ground to camera lens was measured 134cm. The following settings were chosen to take photos: Focal length 400, S 4, F 11, ISO 125; manual mode. Photos of the setup were taken, see Figure \ref{fig:camera_setup}.
+A digital camera (Panasonic Lumix DC-FZ10002) was secured on a tripod stand at maximum height, pointed down and leveled via spirit level. Distance from ground to camera lens was measured 134 cm. The following settings were chosen to take photos: Focal length 400, S 4, F 11, ISO 125; manual mode. Photos of the setup were taken, see Figure \ref{fig:camera_setup}.
 
 100 photos for *Acer pseudoplatanus*, 54 photos for *\acs{A} campestre* and 104 photos for *\acs{A} platanoides* (53 for Spannskamp, 51 for IPM) were taken by remote control with the Panasonic Image App. The photos were copied to a Laptop and backed up to cloud storage and an external SSD.
 
@@ -427,7 +427,7 @@ mm_per_px <- 40/1457.0124
 knitr::include_graphics("img/fiji/P1116384_processed.jpg")
 ```
 
-A FIJI macro was written and used to automatically measure the samara's dimensions. The macro first converted the image to a mask with a set threshold of `0,140`, then cropped, then started a particle analysis in which the biggest length of the largest found area was measured. After that the greatest width perpendicular to that length was measured. Lines were drawn onto the mask and results written into the top left corner of the image (Figure \ref{fig:P1116384_processed}) as well as written into a \ac{csv} file.
+A FIJI macro was written and used to automatically measure the samara's dimensions. The macro first converted the image to a mask with a set threshold range of `0-140`, then cropped, then started a particle analysis in which the biggest length of the largest found area was measured. After that the greatest width perpendicular to that length was measured. Lines were drawn onto the mask and results written into the top left corner of the image (Figure \ref{fig:P1116384_processed}) as well as written into a \ac{csv} file.
 
 The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Build 242) by Posit Software. Mean, standard deviation, standard error and variance were calculated for all samples and for each species/sample separately. Length-to-width ratios were calculated, and the following tests were applied to them: **Kolmogorov–Smirnov** (attempted, but discarded because of ties, see [Discussion](#length-to-width-ratios)) and **Shapiro–Wilk** for normality; **Levene** for homogeneity of variances, **ANOVA**, **Kruskal–Wallis**, and **Dunn's post hoc test** for overall group differences; and **Mann–Whitney *U*** for differences between two selected groups.
 
@@ -437,7 +437,7 @@ The results were processed in R code in a `.Rmd` file in RStudio (2026.06.0 Buil
 
 For experiments with tensile triangles on maple fruits, photos of samples were selected randomly, then [uniaxial](#uniaxial-loading) and [biaxial](#biaxial-loading) methods were attempted in GeoGebra.
 In the uniaxial attempt, a straight line was drawn at the \ac{le} and a line perpendicular to that, touching the tip. Tensile triangles were then drawn into the right angle (compare with Figure \ref{fig:mattheck_tensile_triangles} E-F).
-In the biaxial attempt, straight lines were drawn at the \ac{le} and the \ac{te}, fitted as close as possible. Then, an Angle Bisector was used to draw three triangles each on either sides perpendiculars, the angle then adjusted to best fit the tensile triangles (Figure \ref{fig:mattheck1}). Similarly, these methods were also attempted at wing veins (Figure \ref{fig:mattheck_vein}).
+In the biaxial attempt, straight lines were drawn at the \ac{le} and the \ac{te}, fitted as close as possible. Then, an Angle Bisector was used to draw three triangles each on either side's perpendiculars, the angle then adjusted to best fit the tensile triangles (Figure \ref{fig:mattheck1}). Similarly, these methods were also attempted at wing veins (Figure \ref{fig:mattheck_vein}).
 
 ```{r mattheck1, echo=FALSE, out.width="90%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Tensile triangle method (biaxial) applied to wing tip of a sample of \\textit{A. platanoides}.} Source: own work"}
 knitr::include_graphics("img/mattheck/A platanoides Mattheck 1.png")
@@ -450,7 +450,7 @@ knitr::include_graphics("img/mattheck/A pseudoplatanus Mattheck vein.png")
 ### Bézier curves
 
 Six specimens of each species were selected at random, so that distinct curves could be plotted and clearly examined. Because of limitations in curve visibility during plotting, for *\acs{A} platanoides*, only the specimens collected at the \acs{ipm} were included in the selection, so that an additional tree effect could be avoided. \par
-The first Bézier curve experiments were done in GeoGebra (Figure \ref{fig:geogebra_bezier}; [geogebra.org](https://www.geogebra.org/)). Since this web service can't handle large images and downscales them, cropped sections were used. As the sections were not the same size, GeoGebra treated them differently. Therefore the results were not comparable. \par
+The first Bézier curve experiments were done in GeoGebra (Figure \ref{fig:geogebra_bezier}; [geogebra.org](https://www.geogebra.org/)). Since this web service can not handle large images and downscales them, cropped sections were used. As the sections were not the same size, GeoGebra treated them differently. Therefore the results were not comparable. \par
 \indent From then on, Affinity suite (\acs{v} 3.3.0, [affinity.studio](https://www.affinity.studio/)) was used for all measurements. Cubic Bézier curves were drawn manually with the Pen tool and fitted to the shape of the samara's trailing edge and leading edge respectively with the Node tool (Figure \ref{fig:bezier_pseudoplatanus_affinity}). The curve was exported as \ac{svg} and all \ac{svg} files handled by a custom Python script, resulting in a machine-readable \ac{csv} file, that was imported by R code. The SVG user units represent pixel, which has been cross-checked in order to be able to have comparable data and a way to convert to mm. This was again done by measuring the Millimeter paper and getting the known distance in pixels.
 
 ```{r P1116641_bezier, echo=FALSE, out.width="70%", fig.align = "center", fig.show='hold', fig.cap="Bézier curve on a sample of Acer platanoides Source: own work"}
@@ -547,7 +547,7 @@ df_bezier_points |> ggplot(
   theme_minimal()
 ```
 
-The Bézier curves of multiple samaras were normalized using the following method: First, a common starting point for all curves was calculated by getting the means of the first curve points. Then, the same was done with the last curve points, all curve points in between were transformed by the factor needed for all curves to have the same length and direction, which are different for every curve. Lastly, an average curve was created by calculating the arithmetic means of curve points.
+The Bézier curves of multiple samaras were normalised using the following method: First, a common starting point for all curves was calculated by getting the means of the first curve points. Then, the same was done with the last curve points, all curve points in between were transformed by the factor needed for all curves to have the same length and direction, which are different for every curve. Lastly, an average curve was created by calculating the arithmetic means of curve points.
 
 Amplitudes of Bézier curves were calculated by using the first derivative: `slope = c(NA, diff(Y) / diff(X))` and `slope_change = c(NA, diff(sign(slope)))`.
 
@@ -695,7 +695,7 @@ tab <- as.data.frame(
 tab[] <- lapply(tab, as.numeric)
 ```
 
-Tables \ref{tab:feret} and \ref{tab:widths} show mean, variance, \ac{sd}, and \ac{se} of Feret length and perpendicular width, respectively: The measured samaras have a mean Feret length of `r round(summary$mean_feret_mm, 2)` ± `r round(summary$sd_feret_mm, 2)` mm and a mean width of `r round(summary$mean_width_mm, 2)` ± `r round(summary$sd_width_mm, 2)` mm.
+Tables \ref{tab:feret} and \ref{tab:widths} show mean, variance, \ac{sd}, and \ac{se} of Feret length and perpendicular width, respectively: The measured samaras have a mean Feret length of `r round(summary$mean_feret_mm, 2)` ± `r round(summary$sd_feret_mm, 2)` mm (\ac{sd}) and a mean width of `r round(summary$mean_width_mm, 2)` ± `r round(summary$sd_width_mm, 2)` mm (\ac{sd}).
 
 ```{r echo=FALSE}
 colnames(summary) <- c("Mean Feret length", "Variance of Feret lengths", "SD of Feret lengths", "SE of Feret lengths",
@@ -896,7 +896,7 @@ anova_tab$`Pr(>F)` <- format.pval(anova_tab$`Pr(>F)`, digits = 4, na.form="")
 anova_p <- anova_tab$`Pr(>F)`[1]
 ```
 
-The ANOVA (Ratio \~ sample, Table \ref{tab:anova}) shows, there is a difference between at least two groups (p `r anova_p`).
+The ANOVA (Ratio \~ sample, Table \ref{tab:anova}) shows that there is a difference between at least two groups (p `r anova_p`).
 
 ```{r}
 kable(anova_tab,
@@ -921,7 +921,7 @@ kruskal_table <- data.frame(
 p_kruskal <- kruskal_table$P_value
 ```
 
-The Kruskal–Wallis test (Ratio \~ sample, table \ref{tab:kruskal}) shows, there is a difference between at least two groups (p `r p_kruskal`).
+The Kruskal–Wallis test (Ratio \~ sample, Table \ref{tab:kruskal}) shows, there is a difference between at least two groups (p `r p_kruskal`).
 
 ```{r}
 colnames(kruskal_table)[3] <- "Degrees of Freedom"
@@ -990,7 +990,7 @@ No positive results were obtained from the experiments with tensile triangles; t
 
 Figures \ref{fig:geogebra_bezier} and \ref{fig:bezier_pseudoplatanus_affinity} show the Bézier curves of all three maple species. The curves are plotted in the same orientation in which the samaras were placed on the paper strip for photographing (see Figures \ref{fig:camera_setup} and \ref{fig:P1116384}).
 
-### Trailing Edge
+### Trailing edge
 
 ```{r}
 data_curve_points <- read.csv("svg/svg_points.csv")
@@ -2187,7 +2187,7 @@ total_wing_length_v <- c(
 total_wing_length <- (max(total_wing_length_v) - min(total_wing_length_v)) / px_per_mm
 ```
 
-```{r bezier_mean_curves_both_edges_with_measurements, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading and trailing edge mean bezier curves.} Distances between leading edge and upper amplitude of trailing edge as well as leading edge and lower amplitude of trailing edge were drawn in."}
+```{r bezier_mean_curves_both_edges_with_measurements, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Plots of leading and trailing edge mean Bézier curves.} Distances between leading edge and upper amplitude of trailing edge as well as leading edge and lower amplitude of trailing edge were drawn in."}
 target_upper <- data.frame(
   X = mean_upper_X,
   Y = approx(x = mean_curve_le$X, y = mean_curve_le$Y, xout = mean_upper_X)$y
@@ -2250,25 +2250,25 @@ plot_bezier_df_mean_curves_raw +
 
 ## Samples
 
-Samples were gathered from four trees of three species, which is not enough to get high-quality independent data, but has been deemed sufficient for these first experiments. For future work, including multiple trees per species would expand the dataset and strengthen the validity of the analysis in terms of the general conclusions drawn about the respective species.
+Samples were gathered from four trees of three species, which is not enough to get high-quality independent data, but has been deemed sufficient for these first experiments. For future work, including multiple trees per species would expand the dataset and strengthen the validity of the analysis in terms of the general conclusions drawn about the respective species. Because of only one or two trees per species, the observed variation could result from tree effects rather than species effects.
 
-Some of the samaras examined in this study came from the same schizocarp, while others did not. Because these samaras are not statistically independent (pseudoreplication), the observed variation could result from tree effects rather than species effects.
+Some of the samaras examined in this study came from the same schizocarp, while others did not. Because these samaras are not statistically independent (pseudoreplication), the results should be interpreted with caution. 
 
-Inter-specific variation found in this work can also be explained by lack of higher quality data, location parameters such as neighbouring plants and sun exposition were documented but not assessed. Soil conditions and hours of daylight were neglected even though they are of significance when comparing individuals.
+Inter-specific variation found in this work could also be explained by location parameters such as neighbouring plants and sun exposure. Some location parameteres were documented but not assessed. Soil conditions and hours of daylight were neglected even though they are of significance when comparing individuals.
 
 Also, the degrees of ripeness of the fruits varied. All native maple species' samaras usually ripen in Autumn (see [Introduction](#native-maple-species-in-germany)), but samples for this work were collected in June.
 
 ## Photos
 
-Although the maximum possible distance and the longest focal length were selected, minor inaccuracies in taking the photos may occur. Samaras are three-dimensional objects and won't lay perfectly flat on the piece of paper, so the two-dimensional images are distorted to some degree, therefore skewing the results of measuring. Because of variations in the samples, the aforementioned inaccuracies are considered to be negligible.
+Although the maximum possible distance and the longest focal length were selected, minor inaccuracies in taking the photos may occur. Samaras are three-dimensional objects and will not lay perfectly flat on the piece of paper, so the two-dimensional images are distorted to some degree, therefore skewing the results of measuring. Because of variations in the samples, the aforementioned inaccuracies are considered to be negligible.
 
 ## FIJI measurements
 
 The results of the measurements done in FIJI give a first impression about lengths, widths, and length-to-width ratios. 
-The samples of *\acs{A} platanoides* (Spannskamp) are the longest with a mean Feret length of `r round(summary_detailed |> filter(Location == "Spannskamp") |> select(mean_feret_mm),2)` mm, as expected (see [Introduction](#platanoides-norway-maple)). With a mean Feret length of `r round(summary_detailed |> filter(Location == "IPM") |> select(mean_feret_mm),2)`, the samples of *\acs{A} platanoides* (\ac{ipm}) are unusually small.
+The samples of *\acs{A} platanoides* (Spannskamp) are the longest with a mean Feret length of `r round(summary_detailed |> filter(Location == "Spannskamp") |> select(mean_feret_mm),2)` mm, as expected (see [Introduction](#platanoides-norway-maple)). With a mean Feret length of `r round(summary_detailed |> filter(Location == "IPM") |> select(mean_feret_mm),2)` mm, the samples of *\acs{A} platanoides* (\ac{ipm}) are unusually small.
 The samaras of *\acs{A} campestre* and *\acs{A} pseudoplatanus*, with mean Feret lengths of `r round(summary_detailed |> filter(Species == "Acer campestre") |> select(mean_feret_mm),2)` mm and `r round(summary_detailed |> filter(Species == "Acer pseudoplatanus") |> select(mean_feret_mm),2)` mm respectively are smaller than those of *\acs{A} platanoides* (Spannskamp), as expected.
 
-As for the measurement method, the transition between the seed and the wing is not always consistent: sometimes it is clearly defined, and sometimes it is a gradual transition. To avoid inaccuracy in the automated measurement, the entire fruit was measured in FIJI. However, this was not possible for the fitting of the bezier curves as the goal was to characterize the curve of the wing and not the whole samara. 
+As for the measurement method, the transition between the seed and the wing is not always consistent: sometimes it is clearly defined, and sometimes it is a gradual transition. To avoid inaccuracy in the automated measurement, the entire fruit was measured in FIJI. However, this was not possible for the fitting of the Bézier curves as the goal was to characterize the curve of the wing and not the whole samara. 
 
 The FIJI macro used in this work was written by the author with generative AI support and the code has not yet been peer-reviewed. To check its reliability, a random subset of measurements was cross-checked manually. Time constraints prevented a full cross-check, so undetected errors cannot be ruled out. Cross-checking all measurements in future work would further strengthen confidence in the results.
 
@@ -2278,13 +2278,13 @@ Two photos of *\acs{A} campestre* could not be measured by the macro, therefore 
 
 Due to their distinctive shape, samaras of *\acs{A} pseudoplatanus* are expected to have the greatest length-to-width ratios. The measurements and calculations (Figure \ref{fig:ratios_boxplot} and Table \ref{tab:mean_ratios}) are consistent with this expectation. The mean ratio of *\acs{A} pseudoplatanus* is `r round(mean_ratios |> filter(Species == "Acer pseudoplatanus") |> select(mean_ratio),2)`, that of *\acs{A} campestre* is lowest with `r round(mean_ratios |> filter(Species == "Acer campestre") |> select(mean_ratio),2)`, *\acs{A} platanoides* samaras' ratios fall in between (`r round(mean_ratios |> filter(Location == "IPM") |> select(mean_ratio),2)` for \ac{ipm} and `r round(mean_ratios |> filter(Location == "Spannskamp") |> select(mean_ratio),2)` for Spannskamp).
 
-As there were ties in the Kolmogorov–Smirnov test, Shapiro–Wilk test was used (Table \ref{tab:shapiro}). The tests show, that only the sample of *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`).
+As there were ties in the data, Shapiro–Wilk test was used (Table \ref{tab:shapiro}) instead of Kolmogorov–Smirnov test. The tests show that only the sample of *\acs{A} platanoides* (Spannskamp) comes from a normally distributed population (p $\approx$ `r round(shapiro_Aplatanoides_Spannskamp$p.value,3)`).
 
 Again, normally distributed populations would have been preferred and more data collection is encouraged.
 
-The Levene test showed no homogeneity of variance, so Kruskal–Wallis test was used to compare the groups, an ANOVA to examine if it gives the same result, even though it's a parametric test.
+The Levene test showed no homogeneity of variance, so Kruskal–Wallis test was used to compare the groups, an ANOVA to examine if it gives the same result, even though it is a parametric test.
 
-The Kruskal–Wallis test and the ANOVA show, that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). The Dunn's post hoc test (Table \ref{tab:dunn}) showed significant differences in all groups (*\acs{A} campestre* Botanischer Garten - *\acs{A} platanoides* Spannskamp: adjusted p = `r round(dunn$res$P.adj[2],4)`; other groups: adjusted p < 0.0001), with the exception of the comparison between the two samples of *\acs{A} platanoides* (\acs{ipm} and Spannskamp, adjusted p = `r round(dunn$res$P.adj[3],4)`). According to the Mann–Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, table \ref{tab:wilcox}). This contradiction could not be fully resolved, but it may stem from the different ways the tests use the data: the Mann–Whitney *U* test compares only two groups, whereas Dunn's test evaluates those two groups in the context of all groups.
+The Kruskal–Wallis test and the ANOVA show that there is a difference between at least two groups (p `r p_kruskal`, Table \ref{tab:kruskal}). The Dunn's post hoc test (Table \ref{tab:dunn}) showed significant differences in all groups (*\acs{A} campestre* Botanischer Garten - *\acs{A} platanoides* Spannskamp: adjusted p = `r round(dunn$res$P.adj[2],4)`; other groups: adjusted p < 0.0001), with the exception of the comparison between the two samples of *\acs{A} platanoides* (\acs{ipm} and Spannskamp, adjusted p = `r round(dunn$res$P.adj[3],4)`). According to the Mann–Whitney *U* test, the two samples of *\acs{A} platanoides* differ (p = `r p_wilcox`, Table \ref{tab:wilcox}). This contradiction could not be fully resolved, but it may stem from the different ways the tests use the data: the Mann–Whitney *U* test compares only two groups, whereas Dunn's test evaluates those two groups in the context of all groups.
 
 Arithmetic means were calculated for comparison. However, because three of the four samples did not follow a normal distribution, the results should be interpreted with caution.
 
@@ -2294,7 +2294,7 @@ Tensile triangles were fitted by hand to the wing tip and to wing veins of two r
 
 ## Bézier curves
 
-The Bézier curves for this work were fitted manually to the outline of the samara wing as closely as possible. Although this was performed with care, there remains a degree of inaccuracy. However, given the natural morphological variability of maple samaras, such deviations are expected to have limited influence on the results. The resulting curves therefore provide a sufficiently representative approximation of the wing’s overall topology.
+The Bézier curves for this work were fitted manually to the outline of the samara wing as closely as possible. Although this was performed with care, there remains a degree of inaccuracy. However, given the natural morphological variability of maple samaras, such deviations are expected to have limited influence on the results. The resulting curves therefore provide a sufficiently representative approximation of the wing’s overall topology. In future work, the quality of fit could be quantified by extracting wing outlines from the binary masks in FIJI and calculating the distances between the outline points and the fitted Bézier curves.
 
 The specific samara's flight behaviour was not taken into account in this thesis. An average curve of just one species of maple might outperform the average curve of all samples, as \acs{eg} *\acs{A} platanoides* has a slower rate of descent than *\acs{A} campestre* and *\acs{A} pseudoplatanus* [@reinersmann_analysis_2026{}, not yet published]. The significance of these findings remains to be examined.
 
@@ -2314,7 +2314,7 @@ total <- results |> summarise(feret = mean(Feret*10, na.rm = FALSE), width = mea
 
 With a mean total length of `r round(total$feret,2)` mm, a mean width of  `r round(total$width,2)` mm among all four samples (n = `r total$n`), and a total wing length without tip of `r round(total_wing_length,2)` mm (Figure \ref{fig:bezier_mean_curves_both_edges_with_measurements}), those parameters give a design proposal for wings of artificial samaras.
 
-Although the method of tensile triangles could not reasonably be used to describe wing tips of maple samaras (see [Discussion > Tensile triangles after Mattheck](#tensile-triangles-after-mattheck-3)), the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve), to be able to complete the shape of an average samara wing. This is a design decision and not a consequence of scientific findings.
+Although the method of tensile triangles could not reasonably be used to describe wing tips of maple samaras (see [Tensile triangles after Mattheck](#tensile-triangles-after-mattheck-3)), the wing tip was nevertheless designed using tensile triangles (symmetrical-biaxial) and a closely fitted Bézier curve (Figure \ref{fig:complete_samara}, blue curve), to be able to complete the shape of an average samara wing. This is a design decision and not a consequence of scientific findings.
 
 With the absence of the seed (or nutlet), the samara design is incomplete. In addition, due to the angle of attachment of the seed to the wing, the abstracted leading edge is shorter than the abstracted trailing edge. Experiments involving the addition of a payload are encouraged. The leading edge should be thicker than the remainder of the wing to provide the necessary counterweight, as shown in Figure \ref{fig:Liu_et_al__msi_rotochute}.
 
@@ -2322,25 +2322,25 @@ With the absence of the seed (or nutlet), the samara design is incomplete. In ad
 
 Zhang and Huang [-@zhang_evolution_2025] described the topology of samaras on the basis of 14 distinct standardized points, distinguishing between the seed and the wing. While their work provides a methodology that allows for more precise comparability, the Bézier curves in this work provide a reproducible method to construct biomimetic samaras.
 
-Liu et al [-@liu_maple-seed-inspired_2026] designed rectangular autorotating samara-like flyers (Figure \ref{fig:Liu_et_al__msi_rotochute}). Combining their findings regarding weight-distribution and this research, new designs should be attempted.
+Liu et al. [-@liu_maple-seed-inspired_2026] designed rectangular autorotating samara-like flyers (Figure \ref{fig:Liu_et_al__msi_rotochute}). Combining their findings regarding weight-distribution and this research, new designs should be attempted.
 
-Nave et al [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:samara_collage} (B)).
+Nave et al. [-@nave_wind_2021] produced artificial samaras using 3D printing in a trial-and-error process (Figure \ref{fig:samara_collage} (B)).
 This method does not appear to account for the biological function or the process of abstraction, and therefore may not fully meet the criteria typically used to characterize an approach as biomimetic (see [Introduction](#samaras-and-their-potential-use-in-biomimetics)).
 
 ## Mars exploration
 
-Because of Mars' thin atmosphere (about 1–2 % of Earth's surface density, Figure \ref{fig:atmospheric_density_comparison}), autorotation is of limited use for large payloads [@riegler_comparison_2025]; the lower gravity (Table \ref{tab:planetary_parameters}) partly offsets this. These findings might help designing functioning autorotating Mars landers, since they provide an understanding of the actual samara topology.
+Because of Mars' thin atmosphere (about 1–2 % of Earth's surface density, Figure \ref{fig:atmospheric_density_comparison}), autorotation is of limited use for large payloads [@riegler_comparison_2025]; the lower gravity (Table \ref{tab:planetary_parameters}) partly offsets this. These findings might help in designing functioning autorotating Mars landers, since they provide an understanding of the actual samara topology.
 
 ## Conclusion
 
-This work sets a start for analysis of samara wing outlines by utilizing Bézier curves and is a proof of concept for this methodology. It is yet to be seen, if these findings help improve flight stability and controllability.
+This work provides a starting point for analysis of samara wing outlines by utilizing Bézier curves and is a proof of concept for this methodology. It is yet to be seen if these findings help improve flight stability and controllability.
 
 Only the wings were analysed in this thesis. In order to be able to construct a complete biomimetic samara, more parameters are necessary: weight distribution between the seed, \acs{le} and wing; center of gravity; shape of the seed or payload, respectively. 
 
 **Research questions:**
 
 (1) How do length, width and length-to-width ratio differ among the sampled trees? \
-Length, width and length-to-width ratio differed significantly among the sampled trees. How much species effects and tree effects each contributed to these differences remains to be determined.
+Length and width differed among the sampled trees; the length-to-width ratio differed significantly between all samples except the two *\acs{A} platanoides* trees in Dunn's test. How much species effects and tree effects each contributed to these differences remains to be determined.
 
 (2) Can the wing outline be described by cubic Bézier curves? \
 The leading and trailing edges of 18 samaras could be described by cubic Bézier curves.
@@ -2353,9 +2353,9 @@ In multiple attempts, the wing tips and veins of maple samaras could not be reli
 
 Firstly, these findings encourage experimenting in designing actual technical samaras. Following this work, the author is motivated to build demonstrators using 3D printing, CNC milling machines, and laser cutting, then comparing these flyers with natural samaras and rectangular samaras (Figure \ref{fig:Liu_et_al__msi_rotochute}) regarding fall velocity and stability.
 
-Secondly, if the results of these experiments are promising, more research could be done: As mentioned before, further progress depends on access to independent, higher-quality—that is, independent—data (see [Discussion](#discussion)). 
+Secondly, if the results of these experiments are promising, more research could be done: As mentioned before, further progress depends on access to independent, higher-quality data (see [Discussion](#discussion)). 
 
-Lastly, the three-dimensional shape is of great interest. It is yet to be seen, if curves among the \acs{le} and \acs{te} are of significance in constructing technical samaras.
+Lastly, the three-dimensional shape is of great interest. It is yet to be seen if curves among the \acs{le} and \acs{te} are of significance in constructing technical samaras.
 
 The following hypotheses were concluded from these findings and are encouraged to be tested:
 
@@ -2364,7 +2364,7 @@ The following hypotheses were concluded from these findings and are encouraged t
 2. Although rectangular artificial samara-like flyers can achieve stable autorotation under a reasonable weight distribution [@liu_maple-seed-inspired_2026], the topology is likely to remain relevant, \acs{eg} for flight stability and flyer integrity.
 
 ## Dual-use concerns
-While this research could support improving artificial samara-like flyers and thereby optimize the deployment and distribution of monitoring stations and sensors, it could in principle be adapted for military applications, \acs{eg} in development of drones or airdropped explosives. This thesis doesn't provide any instructions on construction, and the findings are presented at a level of abstraction intended to limit misuse while preserving scientific value. The residual risk is assessed low, since a slow rate of descent and a  non-self-propelled aircraft are unlikely to be of much use in warfare. The potential benefits outweigh the minor risks mentioned here.
+While this research could support improving artificial samara-like flyers and thereby optimise the deployment and distribution of monitoring stations and sensors, it could in principle be adapted for military applications, \acs{eg} in development of drones or airdropped explosives. This thesis does not provide any instructions on construction, and the findings are presented at a level of abstraction intended to limit misuse while preserving scientific value. The residual risk is assessed low, since a slow rate of descent and a  non-self-propelled aircraft are unlikely to be of much use in warfare. The potential benefits outweigh the minor risks mentioned here.
 
 # Acknowledgements {.unnumbered}
 
@@ -2379,7 +2379,7 @@ Also thanks go to my friend Rebecca, who helped me gather maple samaras and ENTE
 ```{r eval=FALSE}
 #I also thank Dr. Karina Lucas Silva-Brandão and Jan-Henrik Pamin from \ac{lib} for showing me the 3D scanner and allowing me to scan one of my samaras. 
 ```
-Finally, thanks to all of you who have asked great and inspiring questions after I've told you about what I'm writing my thesis, and those who told me the mistakes I made.
+Finally, thanks to all of you who have asked great and inspiring questions after I've told you what my thesis was about, and those who pointed out the mistakes I made.
 
 # Bibliography {.unnumbered}
 
