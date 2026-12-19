@@ -196,7 +196,7 @@ knitr::include_graphics(
     "img/introduction/leaf_a_pseudoplatanus.png")
 )
 ```
-\vspace{-2em} \small Images modified from: [@roloff_enzyklopaholzgewachse_2014]
+\vspace{-3.5em} \hfill{} \small Images modified from: [@roloff_enzyklopaholzgewachse_2014]
 
 All *Acer* fruits are schizocarps: when ripe, the individual carpels separate along their sutures and break down into single-seeded, nut-like, winged mericarps  [@schmeil_flora_2024] - the two (or, less commonly, three) samaras.
 All three maple species in this study are *incompletely monoecious*; the flowers are hermaphroditic or functionally unisexual, while rudiments of the opposite sex are usually present [@schmeil_flora_2024].
