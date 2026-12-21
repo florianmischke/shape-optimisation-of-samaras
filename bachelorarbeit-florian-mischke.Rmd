@@ -396,7 +396,7 @@ A digital camera (Panasonic Lumix DC-FZ10002) was secured on a tripod stand at 
 
 100 photos for *Acer pseudoplatanus*, 54 photos for *\acs{A} campestre* and 104 photos for *\acs{A} platanoides* (53 for Spannskamp, 51 for IPM) were taken by remote control with the Panasonic Image App. The photos were copied to a laptop and backed up to cloud storage and an external SSD.
 
-```{r, echo=FALSE, out.width="45%", fig.align = "center", fig.show='hold', fig.cap="\\label{fig:camera_setup}\\textbf{Camera setup.} Camera on tripod pointed down on millimetre sheet of paper. Samara is positioned on the white paper strip (left). View of a samara (A. platanoides) through the camera lens/display (right). Source: own work"}
+```{r, echo=FALSE, out.width="45%", fig.align = "center", fig.show='hold', fig.cap="\\label{fig:camera_setup}\\textbf{Camera setup.} Camera on tripod pointed down on millimetre sheet of paper. Samara is positioned on the white paper strip (left). View of a samara (\\textit{A. platanoides}) through the camera lens/display (right). Source: own work"}
 # Source - https://stackoverflow.com/a/63866499
 # Posted by Werner Hertzog, modified by community. See post 'Timeline' for change history
 # Retrieved 2026-08-03, License - CC BY-SA 4.0
@@ -604,7 +604,7 @@ summary_detailed <- my_data |> group_by(Species, Location) |> drop_na() |> summa
 )
 ```
 
-```{r feret_width_three_acer_species, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_three_acer_species_label}\\textbf{Feret lengths and maximum widths of three Acer species.}"}
+```{r feret_width_three_acer_species, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_three_acer_species_label}\\textbf{Feret lengths and maximum widths of three \\textit{Acer} species.}"}
 n_species <- my_data |> drop_na() |> 
   group_by(Species) |>
   summarise(n = n(), .groups = "drop")
@@ -640,7 +640,7 @@ my_data_longer |> filter(Species == "Acer platanoides") |> ggplot(
   labs(x = "Location", y = "[mm]", color = "")
 ```
 
-```{r feret_width_four_acer_samples, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_four_acer_samples_label}\\textbf{Feret lengths and maximum widths of four samples of Acer species.}"}
+```{r feret_width_four_acer_samples, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:feret_width_four_acer_samples_label}\\textbf{Feret lengths and maximum widths of four samples of \\textit{Acer} species.}"}
 my_data_longer |> ggplot(
   mapping = aes(
     x = label,
@@ -767,7 +767,7 @@ kbl(
 
 Figures \ref{fig:ratios_boxplot} and \ref{fig:ratios_hist} show the distributions of the length-to-width ratios as a box plot and a histogram, respectively.
 
-```{r ratios_boxplot, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:ratios_boxplot_label}\\textbf{Length-to-width ratios of four samples of Acer species.}"}
+```{r ratios_boxplot, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:ratios_boxplot_label}\\textbf{Length-to-width ratios of four samples of \\textit{Acer} species.}"}
 my_data |> ggplot(
   mapping = aes(
     x = label,
@@ -780,7 +780,7 @@ my_data |> ggplot(
   theme(axis.text.x = element_text(angle = 45, vjust = 1, hjust=1))
 ```
 
-```{r ratios_hist, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:ratios_hist_label}\\textbf{Length-to-width ratios of four samples of Acer species.}"}
+```{r ratios_hist, out.width="90%", fig.align = "center", fig.show='hold',  fig.cap="\\label{fig:ratios_hist_label}\\textbf{Length-to-width ratios of four samples of \\textit{Acer} species.}"}
 my_data |> ggplot(
   mapping = aes(
     x = ratio
@@ -1010,7 +1010,7 @@ Figure \ref{fig:bezier_curves_3species_raw} shows curves generated from the raw 
 Figure \ref{fig:bezier_curves_3species} shows these curves with a common starting point for better comparison of lengths and amplitude.
 With common starting and end points, thus equal lengths, the samara's topologies can be compared (Figure \ref{fig:bezier_curves_transformed}).
 
-```{r bezier_curves_3species_raw, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation of three Acer species,} raw data - not adjusted to same origin."}
+```{r bezier_curves_3species_raw, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation of three \\textit{Acer} species,} raw data - not adjusted to same origin."}
 bezier_df_unadjusted <- data_curve_points_merged |> 
   group_by(FileName.x, Species) |> 
   group_modify(~ {
@@ -1061,7 +1061,7 @@ bezier_df_unadjusted |> group_by(Species) |> mutate(
   )
 ```
 
-```{r bezier_curves_3species, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation of three Acer species,} adjusted to common origin."}
+```{r bezier_curves_3species, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation of three \\textit{Acer} species,} adjusted to common origin."}
 # Globalen Mittelpunkt aller ursprünglichen A-Punkte berechnen
 A_global <- data_curve_points_merged |> 
   filter(Point == "A") |> 
@@ -1141,7 +1141,7 @@ bezier_df |> group_by(Species) |> mutate(
   )
 ```
 
-```{r bezier_curves_transformed, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation with transformed data of three Acer species.}"}
+```{r bezier_curves_transformed, echo=FALSE, out.width="100%", fig.align = "center", fig.show='hold', fig.cap="\\textbf{Bézier curve representation with transformed data of three \\textit{Acer} species.}"}
 target_length <- 100
 
 mean_angle <- atan2(
